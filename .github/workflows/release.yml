@@ -1,0 +1,43 @@
+name: Build & Release WordPress Plugin
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build plugin ZIP
+        run: |
+          STAGE_DIR="$(mktemp -d)"
+          mkdir -p "${STAGE_DIR}/tameshk-flow"
+          cp -a . "${STAGE_DIR}/tameshk-flow/"
+          rm -rf \
+            "${STAGE_DIR}/tameshk-flow/.git" \
+            "${STAGE_DIR}/tameshk-flow/.github" \
+            "${STAGE_DIR}/tameshk-flow/.gitignore" \
+            "${STAGE_DIR}/tameshk-flow/.idea" \
+            "${STAGE_DIR}/tameshk-flow/README.md"
+          (cd "${STAGE_DIR}" && zip -r "${GITHUB_WORKSPACE}/tameshk-flow.zip" tameshk-flow)
+          rm -rf "${STAGE_DIR}"
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG_NAME: ${{ github.ref_name }}
+        run: |
+          if gh release view "${TAG_NAME}" >/dev/null 2>&1; then
+            gh release upload "${TAG_NAME}" tameshk-flow.zip --clobber
+          else
+            gh release create "${TAG_NAME}" tameshk-flow.zip \
+              --title "${TAG_NAME}" \
+              --generate-notes
+          fi
