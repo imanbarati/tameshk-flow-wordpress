@@ -35,7 +35,7 @@ final class AutomationsController {
 		$id             = isset( $_POST['connection_id'] ) ? absint( $_POST['connection_id'] ) : 0;
 		$name           = isset( $_POST['name'] ) ? sanitize_text_field( wp_unslash( $_POST['name'] ) ) : '';
 		$event_key      = isset( $_POST['event_key'] ) ? sanitize_text_field( wp_unslash( $_POST['event_key'] ) ) : '';
-		$webhook_url    = isset( $_POST['webhook_url'] ) ? esc_url_raw( trim( (string) wp_unslash( $_POST['webhook_url'] ) ) ) : '';
+		$webhook_url    = isset( $_POST['webhook_url'] ) ? trim( esc_url_raw( wp_unslash( $_POST['webhook_url'] ) ) ) : '';
 		$http_method    = isset( $_POST['http_method'] ) ? sanitize_key( wp_unslash( $_POST['http_method'] ) ) : 'post';
 		$auth_type      = isset( $_POST['auth_type'] ) ? sanitize_key( wp_unslash( $_POST['auth_type'] ) ) : 'none';
 		// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Bearer token secret must preserve special characters such as < and >; control characters are stripped below.
