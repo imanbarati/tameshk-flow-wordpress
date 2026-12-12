@@ -1,67 +1,78 @@
-=== Tameshk Flow ===
-Contributors: mehrshadhassankhani
-Tags: automation, webhook, ai chat, workflow, woocommerce
+=== FlowBridge ===
+Contributors: imanbarati
+Tags: automation, webhook, ai chat, local ai, woocommerce
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Connect WordPress and WooCommerce events to Tameshk Flow webhooks, embed AI chat widgets, and publish Tameshk Flow forms.
+White-label WordPress automation bridge with local AI chat and OpenAI-compatible model connections.
 
 == Description ==
 
-Tameshk Flow for WordPress bridges your WordPress and WooCommerce site with your Tameshk Flow cloud or self-hosted workflows.
+FlowBridge connects WordPress and WooCommerce events to configurable webhooks and provides a floating AI chat widget. Native chat can connect directly to local model servers or any OpenAI-compatible Chat Completions endpoint.
 
-= Key Features =
+= Local AI Compatibility =
 
-* **WordPress & WooCommerce Webhook Automations**: Automatically trigger Tameshk Flow workflows when posts are published or updated, comments are submitted, users register or log in, WooCommerce orders are created or change status, products are updated, or stock runs low.
-* **Smart Test & Production URLs**: Paste either your Production (`/webhook/...`) or Test (`/webhook-test/...`) URL from Tameshk Flow and send sample test payloads with one click.
-* **Secure Authentication**: Supports None, Bearer Token, and Basic Auth with encrypted credential storage.
-* **Execution Logs & Retry**: Inspect outgoing JSON payloads, HTTP status codes, response bodies, and retry failed webhook deliveries directly from WordPress.
-* **Floating AI Chat Widget**: Add a responsive floating chat bubble connected to your Tameshk Flow "On Chat Message" trigger, supporting both Embedded Chat (with automatic light/dark website theme matching) and Native Light Widget modes.
-* **Shortcodes for Forms & Inline Chat**: Embed Tameshk Flow forms with `[tameshkflow_form]` and inline chat interfaces with `[tameshkflow_chat]`.
+* Ollama, LM Studio, LocalAI, llama.cpp server, vLLM, Jan, and compatible APIs.
+* Configurable base URL and model ID.
+* Optional API key, encrypted at rest.
+* Native WordPress proxy; browser visitors never receive the model API key.
+* No cloud account is required when using a local model.
+
+= Automation Features =
+
+* WordPress post, comment, registration and login triggers.
+* WooCommerce order, product and low-stock triggers.
+* Configurable webhook authentication and custom headers.
+* Execution logs, retry controls, and scheduled cleanup.
+* External webhook chat compatibility and form/chat shortcodes.
+* WooCommerce HPOS compatibility.
+
+= Local AI Setup =
+
+1. Start an OpenAI-compatible local inference server.
+2. In FlowBridge > Chat & Forms, enable the widget and select Native WordPress Light Widget.
+3. Select Local / OpenAI-compatible AI server.
+4. Set the server base URL and model ID. For Ollama, a common base URL is `http://127.0.0.1:11434/v1`.
+5. Add an API key only if required by the server.
+
+Important: the base URL must be reachable from the WordPress server. If WordPress runs in a container, localhost refers to that container, not the host machine. Do not expose unauthenticated model servers publicly.
 
 = External Services =
 
-This plugin connects to the Tameshk Flow workflow automation platform (`https://tameshkflow.ir`, or a self-hosted Tameshk Flow instance configured by the site administrator) to execute user-configured automations, chat widgets, and embedded forms.
+In local AI mode, chat messages are sent by the WordPress server to the AI endpoint configured by the site administrator. The connection can remain on a private local network. In webhook or iframe modes, data is sent to the administrator-configured external endpoint.
 
-Data transmitted to Tameshk Flow:
+= Installation =
 
-* **Webhook Automations**: When an enabled WordPress or WooCommerce event occurs (or when an administrator clicks "Send Test"), the plugin sends a JSON payload containing the relevant event details (such as post, comment, user, order, or product data) to the webhook URL configured by the site administrator.
-* **AI Chat Widget**: When a visitor sends a message in the floating chat widget (Native mode), the visitor's message and a temporary browser session identifier are forwarded to the configured Tameshk Flow Chat Webhook URL to generate a reply. In Embedded mode or when using `[tameshkflow_chat]` / `[tameshkflow_form]`, the visitor's browser loads the public Tameshk Flow chat or form URL inside an iframe.
+1. Upload the plugin folder to /wp-content/plugins/ or install its ZIP.
+2. Activate FlowBridge in the Plugins screen.
+3. Open FlowBridge in the WordPress admin menu.
 
-Service legal documents:
+= Frequently Asked Questions =
 
-* Terms of Service: https://tameshkflow.ir/terms
-* Privacy Policy: https://tameshkflow.ir/privacy
+= Do I need a cloud AI account? =
 
-== Installation ==
-
-1. Upload the `tameshk-flow` folder to `/wp-content/plugins/` or install the plugin via the WordPress Plugins screen.
-2. Activate the plugin through the **Plugins** screen in WordPress.
-3. Navigate to **Tameshk Flow** in your WordPress admin menu to configure Webhook Automations, the AI Chat Widget, or General Settings.
-
-== Frequently Asked Questions ==
-
-= Do I need a Tameshk Flow account? =
-
-Yes. You need an active workflow with a Webhook Trigger, Chat Trigger, or Form Trigger on Tameshk Flow (`https://tameshkflow.ir`) or your own self-hosted Tameshk Flow instance.
+No. Use a local model server such as Ollama, LM Studio, LocalAI, llama.cpp, vLLM or Jan. An API key is only needed if the selected endpoint requires it.
 
 = Does it work without WooCommerce? =
 
-Yes. All WordPress core triggers, the AI Chat Widget, and Form/Chat shortcodes work without WooCommerce. WooCommerce triggers are automatically enabled when WooCommerce is active.
+Yes. WordPress automations, local AI chat and shortcodes work without WooCommerce.
 
-= How do I embed a form or chat inside a page? =
+= What does localhost mean? =
 
-Use `[tameshkflow_form url="https://tameshkflow.ir/webhook/YOUR-TOKEN/form" height="620"]` for forms, or `[tameshkflow_chat url="https://tameshkflow.ir/webhook/YOUR-TOKEN/chat" height="540"]` for inline chat.
+It is the network namespace of the WordPress server. If your model server is on another machine or container, configure a reachable hostname or IP address.
 
 = Does uninstalling remove my data? =
 
-By default, your automations and settings are preserved on uninstall. You can enable **Delete all plugin data on uninstall** in **Tameshk Flow > Settings** to remove all plugin tables and options upon deletion.
+By default, settings and logs are preserved. The administrator can enable deletion in FlowBridge > Settings.
 
 == Changelog ==
 
-= 1.0.0 =
-* Initial release with WordPress and WooCommerce webhook automations, encrypted webhook auth, execution logs with retry, floating AI chat widget (Embedded and Native modes), and Form/Chat shortcodes.
+= 1.1.0 =
+* White-label product rebrand to FlowBridge.
+* Added OpenAI-compatible local AI chat connections.
+* Added encrypted optional API key storage.
+* Preserved legacy internal identifiers and webhook mode.

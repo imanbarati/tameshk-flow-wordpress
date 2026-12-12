@@ -8,17 +8,17 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 $tameshkflow_current_page = (string) ( $tameshkflow_view['current_page'] ?? '' );
 $tameshkflow_nav          = is_array( $tameshkflow_view['nav'] ?? null ) ? $tameshkflow_view['nav'] : array();
-$tameshkflow_app_url      = (string) ( $tameshkflow_view['app_url'] ?? 'https://tameshkflow.ir' );
+$tameshkflow_app_url      = (string) ( $tameshkflow_view['app_url'] ?? '' );
 $tameshkflow_notice       = is_array( $tameshkflow_view['notice'] ?? null ) ? $tameshkflow_view['notice'] : null;
 ?>
 <div class="tf-wrap">
     <div class="tf-shell">
         <header class="tf-topbar">
             <a class="tf-brand" href="<?php echo esc_url( admin_url( 'admin.php?page=tameshk-flow' ) ); ?>">
-                <img src="<?php echo esc_url( TAMESHKFLOW_URL . 'assets/images/logo/svg/logo-lockup.svg' ); ?>" alt="<?php echo esc_attr__( 'Tameshk Flow', 'tameshk-flow' ); ?>" class="tf-brand-logo">
+                <img src="<?php echo esc_url( TAMESHKFLOW_URL . 'assets/images/logo/svg/logo-lockup.svg' ); ?>" alt="<?php echo esc_attr__( 'FlowBridge', 'tameshk-flow' ); ?>" class="tf-brand-logo">
             </a>
 
-            <nav class="tf-nav" aria-label="<?php echo esc_attr__( 'Tameshk Flow Navigation', 'tameshk-flow' ); ?>">
+            <nav class="tf-nav" aria-label="<?php echo esc_attr__( 'FlowBridge Navigation', 'tameshk-flow' ); ?>">
 				<?php foreach ( $tameshkflow_nav as $tameshkflow_item ) : ?>
 					<?php $tameshkflow_is_active = ( $tameshkflow_current_page === $tameshkflow_item['slug'] ); ?>
                     <a href="<?php echo esc_url( admin_url( 'admin.php?page=' . $tameshkflow_item['slug'] ) ); ?>" class="tf-nav-link <?php echo $tameshkflow_is_active ? 'is-active' : ''; ?>">
@@ -28,12 +28,14 @@ $tameshkflow_notice       = is_array( $tameshkflow_view['notice'] ?? null ) ? $t
 				<?php endforeach; ?>
             </nav>
 
-            <div class="tf-topbar-actions">
-                <a href="<?php echo esc_url( $tameshkflow_app_url ); ?>" target="_blank" rel="noopener noreferrer" class="tf-btn tf-btn-primary tf-btn-sm">
-                    <span><?php echo esc_html__( 'Open Panel', 'tameshk-flow' ); ?></span>
-					<?php Icon::render( 'external-link', 15 ); ?>
-                </a>
-            </div>
+            <?php if ( $tameshkflow_app_url !== '' ) : ?>
+                <div class="tf-topbar-actions">
+                    <a href="<?php echo esc_url( $tameshkflow_app_url ); ?>" target="_blank" rel="noopener noreferrer" class="tf-btn tf-btn-primary tf-btn-sm">
+                        <span><?php echo esc_html__( 'Open Panel', 'tameshk-flow' ); ?></span>
+                        <?php Icon::render( 'external-link', 15 ); ?>
+                    </a>
+                </div>
+            <?php endif; ?>
         </header>
 
 		<?php if ( is_array( $tameshkflow_notice ) && ! empty( $tameshkflow_notice['message'] ) ) : ?>

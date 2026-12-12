@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 $tameshkflow_settings    = is_array( $tameshkflow_view['settings'] ?? null ) ? $tameshkflow_view['settings'] : array();
 $tameshkflow_stats       = is_array( $tameshkflow_view['stats'] ?? null ) ? $tameshkflow_view['stats'] : array();
 $tameshkflow_has_wc      = ! empty( $tameshkflow_view['has_wc'] );
-$tameshkflow_chat_active = ! empty( $tameshkflow_settings['chat_enabled'] ) && ! empty( $tameshkflow_settings['chat_webhook_url'] );
+$tameshkflow_chat_active = ! empty( $tameshkflow_settings['chat_enabled'] );
 ?>
 <section class="tf-hero">
 	<div class="tf-hero-content">
@@ -19,7 +19,7 @@ $tameshkflow_chat_active = ! empty( $tameshkflow_settings['chat_enabled'] ) && !
 			<span class="tf-accent"><?php echo esc_html__( 'simpler than ever', 'tameshk-flow' ); ?></span>
 		</h1>
 		<p class="tf-hero-desc">
-			<?php echo esc_html__( 'Send WordPress and WooCommerce events to Tameshk Flow workflows in real time, embed your AI chat assistant, and publish forms effortlessly.', 'tameshk-flow' ); ?>
+			<?php echo esc_html__( 'Send WordPress and WooCommerce events to your automation endpoints, connect local AI assistants, and publish forms.', 'tameshk-flow' ); ?>
 		</p>
 		<div class="tf-hero-actions">
 			<a href="<?php echo esc_url( admin_url( 'admin.php?page=tameshk-flow-automations' ) ); ?>" class="tf-btn tf-btn-primary">
@@ -91,7 +91,7 @@ $tameshkflow_chat_active = ! empty( $tameshkflow_settings['chat_enabled'] ) && !
 			<h2><?php echo esc_html__( 'Webhook Automations', 'tameshk-flow' ); ?></h2>
 		</div>
 		<p class="tf-card-text">
-			<?php echo esc_html__( 'Trigger your Tameshk Flow workflows whenever a post is published, a user registers, a comment is submitted, or a WooCommerce order changes status.', 'tameshk-flow' ); ?>
+			<?php echo esc_html__( 'Trigger your configured workflows whenever a post is published, a user registers, a comment is submitted, or a WooCommerce order changes status.', 'tameshk-flow' ); ?>
 		</p>
 		<a href="<?php echo esc_url( admin_url( 'admin.php?page=tameshk-flow-automations' ) ); ?>" class="tf-link">
 			<span><?php echo esc_html__( 'Go to Automations', 'tameshk-flow' ); ?></span>
@@ -104,7 +104,7 @@ $tameshkflow_chat_active = ! empty( $tameshkflow_settings['chat_enabled'] ) && !
 			<h2><?php echo esc_html__( 'AI Chat & Form Embeds', 'tameshk-flow' ); ?></h2>
 		</div>
 		<p class="tf-card-text">
-			<?php echo esc_html__( 'Connect your Tameshk Flow Chat Trigger directly as a floating site widget, or embed Chat and Form triggers anywhere with shortcodes.', 'tameshk-flow' ); ?>
+			<?php echo esc_html__( 'Connect a local AI model or compatible chat endpoint as a floating site widget, or embed external forms and chat with shortcodes.', 'tameshk-flow' ); ?>
 		</p>
 		<a href="<?php echo esc_url( admin_url( 'admin.php?page=tameshk-flow-widgets' ) ); ?>" class="tf-link">
 			<span><?php echo esc_html__( 'Open Chat & Forms', 'tameshk-flow' ); ?></span>

@@ -3,7 +3,7 @@
 
     document.addEventListener('DOMContentLoaded', function () {
         var root = document.querySelector('[data-tf-chat-root]');
-        if (!root || typeof tameshkflowChat === 'undefined') {
+        if (!root || typeof flowbridgeChat === 'undefined') {
             return;
         }
 
@@ -28,7 +28,7 @@
         }
 
         function resolveTheme() {
-            var setting = tameshkflowChat.theme || 'auto';
+            var setting = flowbridgeChat.theme || 'auto';
             if (setting === 'light' || setting === 'dark') {
                 return setting;
             }
@@ -107,7 +107,7 @@
             return;
         }
 
-        var storageKey = tameshkflowChat.storageKey || 'tameshkflow_chat_state';
+        var storageKey = flowbridgeChat.storageKey || 'tameshkflow_chat_state';
         var state = loadState();
         var busy = false;
 
@@ -166,8 +166,8 @@
 
         function renderAll() {
             messagesEl.innerHTML = '';
-            if (tameshkflowChat.welcomeMessage) {
-                appendBubble('bot', tameshkflowChat.welcomeMessage);
+            if (flowbridgeChat.welcomeMessage) {
+                appendBubble('bot', flowbridgeChat.welcomeMessage);
             }
             state.messages.forEach(function (item) {
                 appendBubble(item.role, item.text);
@@ -211,7 +211,7 @@
 
             var typingEl = showTyping();
 
-            window.fetch(tameshkflowChat.endpoint, {
+            window.fetch(flowbridgeChat.endpoint, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -219,7 +219,8 @@
                 },
                 body: JSON.stringify({
                     chatInput: text,
-                    sessionId: state.sessionId
+                    sessionId: state.sessionId,
+                    messages: state.messages.slice(-20).map(function (item) { return { role: item.role === 'bot' ? 'assistant' : item.role, content: item.text }; })
                 })
             })
                 .then(function (res) {
@@ -240,7 +241,7 @@
                         saveState();
                         appendBubble('bot', result.data.reply);
                     } else {
-                        var errMsg = (result.data && result.data.message) ? result.data.message : tameshkflowChat.errorMessage;
+                        var errMsg = (result.data && result.data.message) ? result.data.message : flowbridgeChat.errorMessage;
                         appendBubble('error', errMsg);
                     }
                 })
@@ -248,7 +249,7 @@
                     if (typingEl && typingEl.parentNode) {
                         typingEl.parentNode.removeChild(typingEl);
                     }
-                    appendBubble('error', tameshkflowChat.errorMessage);
+                    appendBubble('error', flowbridgeChat.errorMessage);
                 })
                 .finally(function () {
                     busy = false;

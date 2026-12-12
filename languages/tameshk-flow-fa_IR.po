@@ -1,13 +1,13 @@
-# Persian (Iran) translation for Tameshk Flow.
-# Copyright (C) 2026 Tameshk Flow
+# Persian (Iran) translation for FlowBridge.
+# Copyright (C) 2026 FlowBridge
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Tameshk Flow 1.0.0\n"
+"Project-Id-Version: FlowBridge 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tameshk-flow\n"
 "POT-Creation-Date: 2026-12-12 00:00+0000\n"
 "PO-Revision-Date: 2026-12-12 00:00+0000\n"
-"Last-Translator: Tameshk Flow <https://tameshkflow.ir>\n"
+"Last-Translator: FlowBridge <https://github.com/imanbarati/tameshk-flow-wordpress>\n"
 "Language-Team: Persian (Iran) <fa_IR@li.org>\n"
 "Language: fa_IR\n"
 "MIME-Version: 1.0\n"
@@ -18,13 +18,13 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: tameshk-flow.php includes/Admin/Menu.php templates/admin/layout-header.php
-msgid "Tameshk Flow"
-msgstr "تمشک فلو"
+msgid "FlowBridge"
+msgstr "فلو‌بریج"
 
 #. Description of the plugin
 #: tameshk-flow.php
-msgid "Connect WordPress and WooCommerce events to Tameshk Flow webhooks, embed AI chat widgets, and display Tameshk Flow forms."
-msgstr "اتصال رویدادهای وردپرس و ووکامرس به وب‌هوک‌های تمشک فلو، افزودن ویجت چت هوشمند و نمایش فرم‌های تمشک فلو."
+msgid "Connect WordPress and WooCommerce events to FlowBridge webhooks, embed AI chat widgets, and display FlowBridge forms."
+msgstr "اتصال رویدادهای وردپرس و ووکامرس به وب‌هوک‌های فلو‌بریج، افزودن ویجت چت هوشمند و نمایش فرم‌های فلو‌بریج."
 
 #: includes/Admin/Assets.php
 msgid "Copied!"
@@ -141,8 +141,8 @@ msgid "Settings saved successfully."
 msgstr "تنظیمات با موفقیت ذخیره شد."
 
 #: includes/Admin/SettingsController.php
-msgid "Please enter a valid Tameshk Flow Chat URL before enabling the floating chat widget."
-msgstr "لطفاً پیش از فعال‌سازی ویجت چت شناور، یک نشانی چت معتبر از تمشک فلو وارد کنید."
+msgid "Please enter a valid FlowBridge Chat URL before enabling the floating chat widget."
+msgstr "لطفاً پیش از فعال‌سازی ویجت چت شناور، یک نشانی چت معتبر از فلو‌بریج وارد کنید."
 
 #: includes/Admin/SettingsController.php
 msgid "Chat widget settings saved successfully."
@@ -201,16 +201,16 @@ msgid "Type your message..."
 msgstr "پیام خود را بنویسید..."
 
 #: includes/Frontend/Shortcodes.php
-msgid "Tameshk Flow Form"
-msgstr "فرم تمشک فلو"
+msgid "FlowBridge Form"
+msgstr "فرم فلو‌بریج"
 
 #: includes/Frontend/Shortcodes.php
-msgid "Tameshk Flow Chat"
-msgstr "چت تمشک فلو"
+msgid "FlowBridge Chat"
+msgstr "چت فلو‌بریج"
 
 #: includes/Frontend/Shortcodes.php
-msgid "Tameshk Flow: Please provide a valid public URL in the shortcode."
-msgstr "تمشک فلو: لطفاً یک نشانی عمومی معتبر در کد کوتاه وارد کنید."
+msgid "FlowBridge: Please provide a valid public URL in the shortcode."
+msgstr "فلو‌بریج: لطفاً یک نشانی عمومی معتبر در کد کوتاه وارد کنید."
 
 #: includes/Webhooks/Dispatcher.php
 msgid "Automation connection not found."
@@ -323,8 +323,8 @@ msgid "Webhook Automations"
 msgstr "اتوماسیون‌های وب‌هوک"
 
 #: templates/admin/automations.php
-msgid "Trigger your Tameshk Flow workflows automatically when WordPress or WooCommerce events occur."
-msgstr "با وقوع رویدادهای وردپرس یا ووکامرس، گردش کارهای تمشک فلو را به‌صورت خودکار اجرا کنید."
+msgid "Trigger your FlowBridge workflows automatically when WordPress or WooCommerce events occur."
+msgstr "با وقوع رویدادهای وردپرس یا ووکامرس، گردش کارهای فلو‌بریج را به‌صورت خودکار اجرا کنید."
 
 #: templates/admin/automations.php
 msgid "Create New Automation"
@@ -359,8 +359,8 @@ msgid "Webhook URL (Production or Test)"
 msgstr "نشانی وب‌هوک (اصلی یا تست)"
 
 #: templates/admin/automations.php
-msgid "Paste either the Production or Test URL from Tameshk Flow. Both /webhook/ and /webhook-test/ endpoints are resolved automatically."
-msgstr "نشانی اصلی (Production) یا تست (Test) را از تمشک فلو وارد کنید. هر دو مسیر /webhook/ و /webhook-test/ به‌صورت خودکار تشخیص داده می‌شوند."
+msgid "Paste either the Production or Test URL from FlowBridge. Both /webhook/ and /webhook-test/ endpoints are resolved automatically."
+msgstr "نشانی اصلی (Production) یا تست (Test) را از فلو‌بریج وارد کنید. هر دو مسیر /webhook/ و /webhook-test/ به‌صورت خودکار تشخیص داده می‌شوند."
 
 #: templates/admin/automations.php
 msgid "HTTP Method"
@@ -415,8 +415,8 @@ msgid "Active"
 msgstr "فعال"
 
 #: templates/admin/automations.php
-msgid "Immediately listen for this event and send data to Tameshk Flow."
-msgstr "بلافاصله این رویداد را رصد کرده و داده‌ها را به تمشک فلو ارسال کند."
+msgid "Immediately listen for this event and send data to FlowBridge."
+msgstr "بلافاصله این رویداد را رصد کرده و داده‌ها را به فلو‌بریج ارسال کند."
 
 #: templates/admin/automations.php
 msgid "Update Automation"
@@ -435,8 +435,8 @@ msgid "No automations yet"
 msgstr "هنوز اتوماسیونی ساخته نشده است"
 
 #: templates/admin/automations.php
-msgid "Create your first webhook connection using the form to start automating WordPress with Tameshk Flow."
-msgstr "برای شروع خودکارسازی وردپرس با تمشک فلو، اولین اتصال وب‌هوک خود را از طریق فرم بسازید."
+msgid "Create your first webhook connection using the form to start automating WordPress with FlowBridge."
+msgstr "برای شروع خودکارسازی وردپرس با فلو‌بریج، اولین اتصال وب‌هوک خود را از طریق فرم بسازید."
 
 #: templates/admin/automations.php
 msgid "Paused"
@@ -501,8 +501,8 @@ msgid "simpler than ever"
 msgstr "ساده‌تر از همیشه"
 
 #: templates/admin/dashboard.php
-msgid "Send WordPress and WooCommerce events to Tameshk Flow workflows in real time, embed your AI chat assistant, and publish forms effortlessly."
-msgstr "رویدادهای وردپرس و ووکامرس را به‌صورت آنی به گردش کارهای تمشک فلو ارسال کنید، دستیار چت هوشمند خود را در سایت قرار دهید و فرم‌ها را به‌سادگی منتشر کنید."
+msgid "Send WordPress and WooCommerce events to FlowBridge workflows in real time, embed your AI chat assistant, and publish forms effortlessly."
+msgstr "رویدادهای وردپرس و ووکامرس را به‌صورت آنی به گردش کارهای فلو‌بریج ارسال کنید، دستیار چت هوشمند خود را در سایت قرار دهید و فرم‌ها را به‌سادگی منتشر کنید."
 
 #: templates/admin/dashboard.php
 msgid "Manage Automations"
@@ -557,8 +557,8 @@ msgid "Store event triggers"
 msgstr "رویدادهای فروشگاهی"
 
 #: templates/admin/dashboard.php
-msgid "Trigger your Tameshk Flow workflows whenever a post is published, a user registers, a comment is submitted, or a WooCommerce order changes status."
-msgstr "هر زمان نوشته‌ای منتشر شود، کاربری ثبت‌نام کند، دیدگاهی ثبت شود یا وضعیت سفارش ووکامرس تغییر کند، گردش کارهای تمشک فلو را اجرا کنید."
+msgid "Trigger your FlowBridge workflows whenever a post is published, a user registers, a comment is submitted, or a WooCommerce order changes status."
+msgstr "هر زمان نوشته‌ای منتشر شود، کاربری ثبت‌نام کند، دیدگاهی ثبت شود یا وضعیت سفارش ووکامرس تغییر کند، گردش کارهای فلو‌بریج را اجرا کنید."
 
 #: templates/admin/dashboard.php
 msgid "Go to Automations"
@@ -569,8 +569,8 @@ msgid "AI Chat & Form Embeds"
 msgstr "چت هوشمند و نمایش فرم‌ها"
 
 #: templates/admin/dashboard.php
-msgid "Connect your Tameshk Flow Chat Trigger directly as a floating site widget, or embed Chat and Form triggers anywhere with shortcodes."
-msgstr "تریگر چت تمشک فلو را مستقیماً به‌عنوان ویجت شناور به سایت متصل کنید یا چت و فرم‌ها را با کد کوتاه در هر صفحه‌ای قرار دهید."
+msgid "Connect your FlowBridge Chat Trigger directly as a floating site widget, or embed Chat and Form triggers anywhere with shortcodes."
+msgstr "تریگر چت فلو‌بریج را مستقیماً به‌عنوان ویجت شناور به سایت متصل کنید یا چت و فرم‌ها را با کد کوتاه در هر صفحه‌ای قرار دهید."
 
 #: templates/admin/dashboard.php
 msgid "Open Chat & Forms"
@@ -585,8 +585,8 @@ msgid "View Logs"
 msgstr "مشاهده گزارش‌ها"
 
 #: templates/admin/layout-header.php
-msgid "Tameshk Flow Navigation"
-msgstr "منوی ناوبری تمشک فلو"
+msgid "FlowBridge Navigation"
+msgstr "منوی ناوبری فلو‌بریج"
 
 #: templates/admin/layout-header.php
 msgid "Open Panel"
@@ -713,12 +713,12 @@ msgid "Configure connection defaults, logging retention, and uninstall behavior.
 msgstr "پیکربندی پیش‌فرض‌های اتصال، مدت نگهداری گزارش‌ها و رفتار هنگام حذف افزونه."
 
 #: templates/admin/settings.php
-msgid "Tameshk Flow Instance URL"
-msgstr "نشانی سامانه تمشک فلو"
+msgid "FlowBridge Instance URL"
+msgstr "نشانی سامانه فلو‌بریج"
 
 #: templates/admin/settings.php
-msgid "Default cloud URL is https://tameshkflow.ir. Change only if you self-host Tameshk Flow."
-msgstr "نشانی پیش‌فرض نسخه ابری https://tameshkflow.ir است. تنها در صورتی تغییر دهید که تمشک فلو را روی سرور شخصی میزبانی می‌کنید."
+msgid "Default cloud URL is https://github.com/imanbarati/tameshk-flow-wordpress. Change only if you self-host FlowBridge."
+msgstr "نشانی پیش‌فرض نسخه ابری https://github.com/imanbarati/tameshk-flow-wordpress است. تنها در صورتی تغییر دهید که فلو‌بریج را روی سرور شخصی میزبانی می‌کنید."
 
 #: templates/admin/settings.php
 msgid "Webhook Timeout (Seconds)"
@@ -761,8 +761,8 @@ msgid "AI Chat Widget & Shortcodes"
 msgstr "ویجت چت هوشمند و کدهای کوتاه"
 
 #: templates/admin/widgets.php
-msgid "Connect your Tameshk Flow Chat and Form triggers directly to your WordPress site."
-msgstr "تریگرهای چت و فرم تمشک فلو را مستقیماً به سایت وردپرسی خود متصل کنید."
+msgid "Connect your FlowBridge Chat and Form triggers directly to your WordPress site."
+msgstr "تریگرهای چت و فرم فلو‌بریج را مستقیماً به سایت وردپرسی خود متصل کنید."
 
 #: templates/admin/widgets.php
 msgid "Floating AI Chat Widget"
@@ -773,32 +773,32 @@ msgid "Enable floating chat widget"
 msgstr "فعال‌سازی ویجت چت شناور"
 
 #: templates/admin/widgets.php
-msgid "Display the Tameshk Flow AI assistant bubble in the corner of your site."
-msgstr "نمایش دکمه شناور دستیار هوشمند تمشک فلو در گوشه سایت."
+msgid "Display the FlowBridge AI assistant bubble in the corner of your site."
+msgstr "نمایش دکمه شناور دستیار هوشمند فلو‌بریج در گوشه سایت."
 
 #: templates/admin/widgets.php
-msgid "Tameshk Flow Chat URL"
-msgstr "نشانی چت تمشک فلو"
+msgid "FlowBridge Chat URL"
+msgstr "نشانی چت فلو‌بریج"
 
 #: templates/admin/widgets.php
-msgid "Copy the Public Chat URL from your \"On Chat Message\" trigger node in Tameshk Flow."
-msgstr "نشانی عمومی چت (Public Chat URL) را از نود تریگر «On Chat Message» در تمشک فلو کپی کنید."
+msgid "Copy the Public Chat URL from your \"On Chat Message\" trigger node in FlowBridge."
+msgstr "نشانی عمومی چت (Public Chat URL) را از نود تریگر «On Chat Message» در فلو‌بریج کپی کنید."
 
 #: templates/admin/widgets.php
 msgid "Widget Display Mode"
 msgstr "حالت نمایش ویجت"
 
 #: templates/admin/widgets.php
-msgid "Tameshk Flow Embedded Chat (Built-in Responsive UI)"
-msgstr "چت تعبیه‌شده تمشک فلو (رابط واکنش‌گرای داخلی)"
+msgid "FlowBridge Embedded Chat (Built-in Responsive UI)"
+msgstr "چت تعبیه‌شده فلو‌بریج (رابط واکنش‌گرای داخلی)"
 
 #: templates/admin/widgets.php
 msgid "Native WordPress Light Widget (Proxy API)"
 msgstr "ویجت سبک بومی وردپرس (پروکسی API)"
 
 #: templates/admin/widgets.php
-msgid "Embedded mode loads your Tameshk Flow chat page directly inside the floating corner popup."
-msgstr "در حالت تعبیه‌شده، صفحه چت تمشک فلو مستقیماً درون پنجره شناور گوشه سایت بارگذاری می‌شود."
+msgid "Embedded mode loads your FlowBridge chat page directly inside the floating corner popup."
+msgstr "در حالت تعبیه‌شده، صفحه چت فلو‌بریج مستقیماً درون پنجره شناور گوشه سایت بارگذاری می‌شود."
 
 #: templates/admin/widgets.php
 msgid "Chat Theme"
@@ -877,8 +877,8 @@ msgid "Form Embed Shortcode"
 msgstr "کد کوتاه نمایش فرم"
 
 #: templates/admin/widgets.php
-msgid "Embed any Tameshk Flow \"On Form Submission\" trigger inside pages or posts using this shortcode:"
-msgstr "با استفاده از این کد کوتاه، هر تریگر «On Form Submission» تمشک فلو را درون برگه‌ها یا نوشته‌ها نمایش دهید:"
+msgid "Embed any FlowBridge \"On Form Submission\" trigger inside pages or posts using this shortcode:"
+msgstr "با استفاده از این کد کوتاه، هر تریگر «On Form Submission» فلو‌بریج را درون برگه‌ها یا نوشته‌ها نمایش دهید:"
 
 #: templates/admin/widgets.php
 msgid "Inline Chat Shortcode"

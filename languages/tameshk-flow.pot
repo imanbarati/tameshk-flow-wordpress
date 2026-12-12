@@ -1,8 +1,8 @@
-# Copyright (C) 2026 Tameshk Flow
+# Copyright (C) 2026 FlowBridge
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Tameshk Flow 1.0.0\n"
+"Project-Id-Version: FlowBridge 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tameshk-flow\n"
 "POT-Creation-Date: 2026-12-12 00:00+0000\n"
 "MIME-Version: 1.0\n"
@@ -15,12 +15,12 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: tameshk-flow.php includes/Admin/Menu.php templates/admin/layout-header.php
-msgid "Tameshk Flow"
+msgid "FlowBridge"
 msgstr ""
 
 #. Description of the plugin
 #: tameshk-flow.php
-msgid "Connect WordPress and WooCommerce events to Tameshk Flow webhooks, embed AI chat widgets, and display Tameshk Flow forms."
+msgid "Connect WordPress and WooCommerce events to FlowBridge webhooks, embed AI chat widgets, and display FlowBridge forms."
 msgstr ""
 
 #: includes/Admin/Assets.php
@@ -138,7 +138,7 @@ msgid "Settings saved successfully."
 msgstr ""
 
 #: includes/Admin/SettingsController.php
-msgid "Please enter a valid Tameshk Flow Chat URL before enabling the floating chat widget."
+msgid "Please enter a valid FlowBridge Chat URL before enabling the floating chat widget."
 msgstr ""
 
 #: includes/Admin/SettingsController.php
@@ -198,15 +198,15 @@ msgid "Type your message..."
 msgstr ""
 
 #: includes/Frontend/Shortcodes.php
-msgid "Tameshk Flow Form"
+msgid "FlowBridge Form"
 msgstr ""
 
 #: includes/Frontend/Shortcodes.php
-msgid "Tameshk Flow Chat"
+msgid "FlowBridge Chat"
 msgstr ""
 
 #: includes/Frontend/Shortcodes.php
-msgid "Tameshk Flow: Please provide a valid public URL in the shortcode."
+msgid "FlowBridge: Please provide a valid public URL in the shortcode."
 msgstr ""
 
 #: includes/Webhooks/Dispatcher.php
@@ -320,7 +320,7 @@ msgid "Webhook Automations"
 msgstr ""
 
 #: templates/admin/automations.php
-msgid "Trigger your Tameshk Flow workflows automatically when WordPress or WooCommerce events occur."
+msgid "Trigger your FlowBridge workflows automatically when WordPress or WooCommerce events occur."
 msgstr ""
 
 #: templates/admin/automations.php
@@ -356,7 +356,7 @@ msgid "Webhook URL (Production or Test)"
 msgstr ""
 
 #: templates/admin/automations.php
-msgid "Paste either the Production or Test URL from Tameshk Flow. Both /webhook/ and /webhook-test/ endpoints are resolved automatically."
+msgid "Paste either the Production or Test URL from FlowBridge. Both /webhook/ and /webhook-test/ endpoints are resolved automatically."
 msgstr ""
 
 #: templates/admin/automations.php
@@ -412,7 +412,7 @@ msgid "Active"
 msgstr ""
 
 #: templates/admin/automations.php
-msgid "Immediately listen for this event and send data to Tameshk Flow."
+msgid "Immediately listen for this event and send data to FlowBridge."
 msgstr ""
 
 #: templates/admin/automations.php
@@ -432,7 +432,7 @@ msgid "No automations yet"
 msgstr ""
 
 #: templates/admin/automations.php
-msgid "Create your first webhook connection using the form to start automating WordPress with Tameshk Flow."
+msgid "Create your first webhook connection using the form to start automating WordPress with FlowBridge."
 msgstr ""
 
 #: templates/admin/automations.php
@@ -498,7 +498,7 @@ msgid "simpler than ever"
 msgstr ""
 
 #: templates/admin/dashboard.php
-msgid "Send WordPress and WooCommerce events to Tameshk Flow workflows in real time, embed your AI chat assistant, and publish forms effortlessly."
+msgid "Send WordPress and WooCommerce events to FlowBridge workflows in real time, embed your AI chat assistant, and publish forms effortlessly."
 msgstr ""
 
 #: templates/admin/dashboard.php
@@ -554,7 +554,7 @@ msgid "Store event triggers"
 msgstr ""
 
 #: templates/admin/dashboard.php
-msgid "Trigger your Tameshk Flow workflows whenever a post is published, a user registers, a comment is submitted, or a WooCommerce order changes status."
+msgid "Trigger your FlowBridge workflows whenever a post is published, a user registers, a comment is submitted, or a WooCommerce order changes status."
 msgstr ""
 
 #: templates/admin/dashboard.php
@@ -566,7 +566,7 @@ msgid "AI Chat & Form Embeds"
 msgstr ""
 
 #: templates/admin/dashboard.php
-msgid "Connect your Tameshk Flow Chat Trigger directly as a floating site widget, or embed Chat and Form triggers anywhere with shortcodes."
+msgid "Connect your FlowBridge Chat Trigger directly as a floating site widget, or embed Chat and Form triggers anywhere with shortcodes."
 msgstr ""
 
 #: templates/admin/dashboard.php
@@ -582,7 +582,7 @@ msgid "View Logs"
 msgstr ""
 
 #: templates/admin/layout-header.php
-msgid "Tameshk Flow Navigation"
+msgid "FlowBridge Navigation"
 msgstr ""
 
 #: templates/admin/layout-header.php
@@ -710,11 +710,11 @@ msgid "Configure connection defaults, logging retention, and uninstall behavior.
 msgstr ""
 
 #: templates/admin/settings.php
-msgid "Tameshk Flow Instance URL"
+msgid "FlowBridge Instance URL"
 msgstr ""
 
 #: templates/admin/settings.php
-msgid "Default cloud URL is https://tameshkflow.ir. Change only if you self-host Tameshk Flow."
+msgid "Default cloud URL is https://github.com/imanbarati/tameshk-flow-wordpress. Change only if you self-host FlowBridge."
 msgstr ""
 
 #: templates/admin/settings.php
@@ -758,7 +758,7 @@ msgid "AI Chat Widget & Shortcodes"
 msgstr ""
 
 #: templates/admin/widgets.php
-msgid "Connect your Tameshk Flow Chat and Form triggers directly to your WordPress site."
+msgid "Connect your FlowBridge Chat and Form triggers directly to your WordPress site."
 msgstr ""
 
 #: templates/admin/widgets.php
@@ -770,15 +770,15 @@ msgid "Enable floating chat widget"
 msgstr ""
 
 #: templates/admin/widgets.php
-msgid "Display the Tameshk Flow AI assistant bubble in the corner of your site."
+msgid "Display the FlowBridge AI assistant bubble in the corner of your site."
 msgstr ""
 
 #: templates/admin/widgets.php
-msgid "Tameshk Flow Chat URL"
+msgid "FlowBridge Chat URL"
 msgstr ""
 
 #: templates/admin/widgets.php
-msgid "Copy the Public Chat URL from your \"On Chat Message\" trigger node in Tameshk Flow."
+msgid "Copy the Public Chat URL from your \"On Chat Message\" trigger node in FlowBridge."
 msgstr ""
 
 #: templates/admin/widgets.php
@@ -786,7 +786,7 @@ msgid "Widget Display Mode"
 msgstr ""
 
 #: templates/admin/widgets.php
-msgid "Tameshk Flow Embedded Chat (Built-in Responsive UI)"
+msgid "FlowBridge Embedded Chat (Built-in Responsive UI)"
 msgstr ""
 
 #: templates/admin/widgets.php
@@ -794,7 +794,7 @@ msgid "Native WordPress Light Widget (Proxy API)"
 msgstr ""
 
 #: templates/admin/widgets.php
-msgid "Embedded mode loads your Tameshk Flow chat page directly inside the floating corner popup."
+msgid "Embedded mode loads your FlowBridge chat page directly inside the floating corner popup."
 msgstr ""
 
 #: templates/admin/widgets.php
@@ -874,7 +874,7 @@ msgid "Form Embed Shortcode"
 msgstr ""
 
 #: templates/admin/widgets.php
-msgid "Embed any Tameshk Flow \"On Form Submission\" trigger inside pages or posts using this shortcode:"
+msgid "Embed any FlowBridge \"On Form Submission\" trigger inside pages or posts using this shortcode:"
 msgstr ""
 
 #: templates/admin/widgets.php

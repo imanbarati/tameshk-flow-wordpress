@@ -1,12 +1,12 @@
 <?php
 /**
- * Plugin Name:       Tameshk Flow
- * Description:       Connect WordPress and WooCommerce events to Tameshk Flow webhooks, embed AI chat widgets, and display Tameshk Flow forms.
- * Version:           1.0.0
+ * Plugin Name:       FlowBridge
+ * Description:       White-label WordPress automation bridge with local AI chat and OpenAI-compatible model connections.
+ * Version:           1.1.0
  * Requires at least: 6.2
  * Requires PHP:      8.0
- * Author:            Tameshk Flow
- * Author URI:        https://tameshkflow.ir
+ * Author:            FlowBridge
+ * Author URI:        https://github.com/imanbarati/tameshk-flow-wordpress
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       tameshk-flow
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'TAMESHKFLOW_VERSION', '1.0.0' );
+define( 'TAMESHKFLOW_VERSION', '1.1.0' );
 define( 'TAMESHKFLOW_DB_VERSION', '1.0.0' );
 define( 'TAMESHKFLOW_FILE', __FILE__ );
 define( 'TAMESHKFLOW_PATH', plugin_dir_path( __FILE__ ) );
