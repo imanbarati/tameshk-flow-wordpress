@@ -21,8 +21,8 @@ $tameshkflow_settings = is_array( $tameshkflow_view['settings'] ?? null ) ? $tam
 
 	<div class="tf-field">
 		<label for="tf_app_url" class="tf-label"><?php echo esc_html__( 'Automation Service URL', 'tameshk-flow' ); ?></label>
-		<input type="url" id="tf_app_url" name="app_url" class="tf-input tf-ltr" value="<?php echo esc_attr( (string) ( $tameshkflow_settings['app_url'] ?? 'https://your-workflow.example' ) ); ?>" placeholder="https://tameshkflow.ir" >
-		<p class="tf-help"><?php echo esc_html__( 'Default cloud URL is https://tameshkflow.ir. Change only if you self-host Tameshk Flow.', 'tameshk-flow' ); ?></p>
+		<input type="url" id="tf_app_url" name="app_url" class="tf-input tf-ltr" value="<?php echo esc_attr( (string) ( $tameshkflow_settings['app_url'] ?? 'https://your-workflow.example' ) ); ?>" placeholder="https://your-workflow.example" >
+		<p class="tf-help"><?php echo esc_html__( 'Optional URL for your external workflow automation service.', 'tameshk-flow' ); ?></p>
 	</div>
 
 	<div class="tf-field-row">
