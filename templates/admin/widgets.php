@@ -10,7 +10,7 @@ $tameshkflow_settings       = is_array( $tameshkflow_view['settings'] ?? null ) 
 $tameshkflow_pages          = is_array( $tameshkflow_view['pages'] ?? null ) ? $tameshkflow_view['pages'] : array();
 $tameshkflow_selected_pages = is_array( $tameshkflow_settings['chat_page_ids'] ?? null ) ? $tameshkflow_settings['chat_page_ids'] : array();
 $tameshkflow_display_mode   = (string) ( $tameshkflow_settings['chat_display_mode'] ?? 'all' );
-$tameshkflow_widget_mode    = (string) ( $tameshkflow_settings['chat_widget_mode'] ?? 'embed' );
+$tameshkflow_widget_mode    = (string) ( $tameshkflow_settings['chat_widget_mode'] ?? 'native' );
 $tameshkflow_chat_theme     = (string) ( $tameshkflow_settings['chat_theme'] ?? 'auto' );
 $tameshkflow_chat_enabled   = ! empty( $tameshkflow_settings['chat_enabled'] );
 ?>
@@ -33,7 +33,7 @@ $tameshkflow_chat_enabled   = ! empty( $tameshkflow_settings['chat_enabled'] );
 
         <div class="tf-field tf-field-toggle">
             <label class="tf-switch">
-                <input type="checkbox" id="tf_chat_enabled" name="chat_enabled" value="1" <?php checked( $tameshkflow_chat_enabled ); ?> data-tf-require-target="tf_chat_base_url">
+                <input type="checkbox" id="tf_chat_enabled" name="chat_enabled" value="1" <?php checked( $tameshkflow_chat_enabled ); ?> >
                 <span class="tf-switch-slider"></span>
             </label>
             <div>
