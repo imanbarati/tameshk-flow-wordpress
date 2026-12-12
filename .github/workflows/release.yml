@@ -42,7 +42,7 @@ jobs:
             "${STAGE_DIR}/tameshk-flow/.gitignore" \
             "${STAGE_DIR}/tameshk-flow/.idea" \
             "${STAGE_DIR}/tameshk-flow/README.md"
-          (cd "${STAGE_DIR}" && zip -r "${GITHUB_WORKSPACE}/tameshk-flow.zip" flowbridge)
+          (cd "${STAGE_DIR}" && zip -r "${GITHUB_WORKSPACE}/flowbridge.zip" tameshk-flow)
           rm -rf "${STAGE_DIR}"
 
       - name: Publish GitHub Release
