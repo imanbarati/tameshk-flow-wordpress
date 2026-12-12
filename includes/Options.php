@@ -55,7 +55,14 @@ final class Options {
 			$stored = array();
 		}
 
-		return wp_parse_args( $stored, self::defaults() );
+		$defaults = self::defaults();
+		if ( ! array_key_exists( 'chat_provider', $stored ) && ! empty( $stored['chat_webhook_url'] ) ) {
+			$defaults['chat_provider'] = 'webhook';
+		}
+		if ( ! array_key_exists( 'chat_widget_mode', $stored ) && ! empty( $stored['chat_webhook_url'] ) ) {
+			$defaults['chat_widget_mode'] = 'embed';
+		}
+		return wp_parse_args( $stored, $defaults );
 	}
 
 	public static function get( string $key, mixed $default = null ): mixed {
