@@ -132,13 +132,20 @@
         });
 
         document.querySelectorAll('[data-tf-provider-select]').forEach(function (providerSelect) {
+            var enabledCheckbox = document.getElementById('tf_chat_enabled');
             var syncProvider = function () {
                 var provider = providerSelect.value;
                 document.querySelectorAll('[data-tf-provider-panel]').forEach(function (panel) {
                     panel.classList.toggle('tf-hidden', panel.getAttribute('data-tf-provider-panel') !== provider);
                 });
+                var enabled = !!(enabledCheckbox && enabledCheckbox.checked);
+                var baseUrl = document.getElementById('tf_chat_base_url');
+                var webhookUrl = document.getElementById('tf_chat_webhook_url');
+                if (baseUrl) { baseUrl.required = enabled && provider === 'local_openai'; }
+                if (webhookUrl) { webhookUrl.required = enabled && provider === 'webhook'; }
             };
             providerSelect.addEventListener('change', syncProvider);
+            if (enabledCheckbox) { enabledCheckbox.addEventListener('change', syncProvider); }
             syncProvider();
         });
 
