@@ -1177,3 +1177,27 @@
     height: 15px;
     flex-shrink: 0;
 }
+
+/* RTL Polish (Persian / Arabic) */
+body.rtl .tf-dropdown-group {
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+body.rtl .tf-table td.tf-ltr {
+    text-align: right;
+    unicode-bidi: isolate;
+}
+
+body.rtl .tf-conn-url.tf-ltr {
+    justify-content: flex-end;
+}
+
+body.rtl .tf-topbar-actions .tf-icon {
+    transform: scaleX(-1);
+}
+
+body.rtl .tf-stat-value,
+body.rtl .tf-count-pill {
+    font-variant-numeric: tabular-nums;
+}

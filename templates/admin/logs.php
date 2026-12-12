@@ -145,7 +145,11 @@ $tameshkflow_logs_base_url = add_query_arg(
                         <td class="tf-ltr">
                             <span class="tf-method-tag"><?php echo esc_html( (string) $tameshkflow_log['http_method'] ); ?></span>
                             <span class="tf-http-code"><?php echo esc_html( (string) $tameshkflow_log['response_code'] ); ?></span>
-                            <span class="tf-duration"><?php echo esc_html( sprintf( '%d ms', (int) $tameshkflow_log['duration_ms'] ) ); ?></span>
+                            <?php
+                               /* translators: %d: Request duration in milliseconds. */
+                               $tameshkflow_duration_text = sprintf( __( '%d ms', 'tameshk-flow' ), (int) $tameshkflow_log['duration_ms'] );
+                            ?>
+                            <span class="tf-duration"><?php echo esc_html( $tameshkflow_duration_text ); ?></span>
                         </td>
                         <td class="tf-ltr tf-table-time"><?php echo esc_html( (string) $tameshkflow_log['created_at'] ); ?></td>
                         <td>

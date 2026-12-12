@@ -1,0 +1,909 @@
+# Persian (Iran) translation for Tameshk Flow.
+# Copyright (C) 2026 Tameshk Flow
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Tameshk Flow 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tameshk-flow\n"
+"POT-Creation-Date: 2026-12-12 00:00+0000\n"
+"PO-Revision-Date: 2026-12-12 00:00+0000\n"
+"Last-Translator: Tameshk Flow <https://tameshkflow.ir>\n"
+"Language-Team: Persian (Iran) <fa_IR@li.org>\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
+"X-Domain: tameshk-flow\n"
+
+#. Plugin Name of the plugin
+#: tameshk-flow.php includes/Admin/Menu.php templates/admin/layout-header.php
+msgid "Tameshk Flow"
+msgstr "تمشک فلو"
+
+#. Description of the plugin
+#: tameshk-flow.php
+msgid "Connect WordPress and WooCommerce events to Tameshk Flow webhooks, embed AI chat widgets, and display Tameshk Flow forms."
+msgstr "اتصال رویدادهای وردپرس و ووکامرس به وب‌هوک‌های تمشک فلو، افزودن ویجت چت هوشمند و نمایش فرم‌های تمشک فلو."
+
+#: includes/Admin/Assets.php
+msgid "Copied!"
+msgstr "کپی شد!"
+
+#: includes/Admin/Assets.php templates/admin/widgets.php
+msgid "Copy"
+msgstr "کپی"
+
+#: includes/Admin/AutomationsController.php
+msgid "Please provide a valid name, trigger event, and webhook URL."
+msgstr "لطفاً یک نام، رویداد و نشانی وب‌هوک معتبر وارد کنید."
+
+#: includes/Admin/AutomationsController.php
+msgid "Automation updated successfully."
+msgstr "اتوماسیون با موفقیت به‌روزرسانی شد."
+
+#: includes/Admin/AutomationsController.php
+msgid "Automation not found or could not be updated."
+msgstr "اتوماسیون پیدا نشد یا امکان به‌روزرسانی آن وجود نداشت."
+
+#: includes/Admin/AutomationsController.php
+msgid "Automation created successfully."
+msgstr "اتوماسیون با موفقیت ایجاد شد."
+
+#: includes/Admin/AutomationsController.php
+msgid "Failed to create automation."
+msgstr "ایجاد اتوماسیون با خطا مواجه شد."
+
+#: includes/Admin/AutomationsController.php
+msgid "Automation enabled."
+msgstr "اتوماسیون فعال شد."
+
+#: includes/Admin/AutomationsController.php
+msgid "Automation paused."
+msgstr "اتوماسیون متوقف شد."
+
+#: includes/Admin/AutomationsController.php
+msgid "Automation deleted."
+msgstr "اتوماسیون حذف شد."
+
+#. translators: 1: HTTP response status code, 2: Request duration in milliseconds.
+#: includes/Admin/AutomationsController.php
+#, php-format
+msgid "Test payload delivered successfully (HTTP %1$d in %2$d ms)."
+msgstr "داده تست با موفقیت ارسال شد (کد HTTP %1$d در %2$d میلی‌ثانیه)."
+
+#. translators: %s: Error message returned from test webhook delivery.
+#: includes/Admin/AutomationsController.php
+#, php-format
+msgid "Test delivery failed: %s"
+msgstr "ارسال تست ناموفق بود: %s"
+
+#: includes/Admin/AutomationsController.php includes/Admin/LogsController.php
+msgid "Unknown error."
+msgstr "خطای ناشناخته."
+
+#: includes/Admin/AutomationsController.php includes/Admin/LogsController.php
+#: includes/Admin/SettingsController.php
+msgid "Unauthorized action."
+msgstr "دسترسی غیرمجاز."
+
+#. translators: 1: HTTP response status code, 2: Request duration in milliseconds.
+#: includes/Admin/LogsController.php
+#, php-format
+msgid "Webhook retried successfully (HTTP %1$d in %2$d ms)."
+msgstr "ارسال مجدد وب‌هوک با موفقیت انجام شد (کد HTTP %1$d در %2$d میلی‌ثانیه)."
+
+#. translators: %s: Error message returned from webhook retry.
+#: includes/Admin/LogsController.php
+#, php-format
+msgid "Retry failed: %s"
+msgstr "ارسال مجدد ناموفق بود: %s"
+
+#: includes/Admin/LogsController.php
+msgid "Log entry deleted."
+msgstr "گزارش حذف شد."
+
+#: includes/Admin/LogsController.php
+msgid "All execution logs cleared."
+msgstr "تمام گزارش‌های اجرا پاک شدند."
+
+#: includes/Admin/Menu.php includes/Admin/PageRenderer.php
+msgid "Dashboard"
+msgstr "پیشخوان"
+
+#: includes/Admin/Menu.php includes/Admin/PageRenderer.php
+msgid "Automations"
+msgstr "اتوماسیون‌ها"
+
+#: includes/Admin/Menu.php includes/Admin/PageRenderer.php
+msgid "Chat & Forms"
+msgstr "چت و فرم‌ها"
+
+#: includes/Admin/Menu.php templates/admin/dashboard.php
+#: templates/admin/logs.php
+msgid "Execution Logs"
+msgstr "گزارش اجراها"
+
+#: includes/Admin/Menu.php includes/Admin/PageRenderer.php
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: includes/Admin/PageRenderer.php
+msgid "You do not have permission to access this page."
+msgstr "شما اجازه دسترسی به این صفحه را ندارید."
+
+#: includes/Admin/PageRenderer.php
+msgid "Logs"
+msgstr "گزارش‌ها"
+
+#: includes/Admin/SettingsController.php
+msgid "Settings saved successfully."
+msgstr "تنظیمات با موفقیت ذخیره شد."
+
+#: includes/Admin/SettingsController.php
+msgid "Please enter a valid Tameshk Flow Chat URL before enabling the floating chat widget."
+msgstr "لطفاً پیش از فعال‌سازی ویجت چت شناور، یک نشانی چت معتبر از تمشک فلو وارد کنید."
+
+#: includes/Admin/SettingsController.php
+msgid "Chat widget settings saved successfully."
+msgstr "تنظیمات ویجت چت با موفقیت ذخیره شد."
+
+#: includes/Frontend/ChatProxy.php
+msgid "Chat widget is not active."
+msgstr "ویجت چت فعال نیست."
+
+#: includes/Frontend/ChatProxy.php
+msgid "Native chat proxy is not enabled."
+msgstr "پروکسی چت بومی فعال نیست."
+
+#: includes/Frontend/ChatProxy.php
+msgid "Chat endpoint is not configured."
+msgstr "نشانی سرویس چت پیکربندی نشده است."
+
+#: includes/Frontend/ChatProxy.php
+msgid "Too many messages. Please wait a moment before trying again."
+msgstr "تعداد پیام‌های ارسالی زیاد است. لطفاً کمی صبر کنید و دوباره تلاش کنید."
+
+#: includes/Frontend/ChatProxy.php
+msgid "Message cannot be empty."
+msgstr "متن پیام نمی‌تواند خالی باشد."
+
+#: includes/Frontend/ChatProxy.php
+msgid "Could not connect to the AI assistant."
+msgstr "اتصال به دستیار هوشمند برقرار نشد."
+
+#: includes/Frontend/ChatProxy.php
+msgid "The AI assistant returned an error. Please try again."
+msgstr "دستیار هوشمند با خطا مواجه شد. لطفاً دوباره تلاش کنید."
+
+#: includes/Frontend/ChatProxy.php
+msgid "Your message was received."
+msgstr "پیام شما دریافت شد."
+
+#: includes/Frontend/ChatWidget.php templates/admin/widgets.php
+msgid "Hello! How can I help you today?"
+msgstr "سلام! چطور می‌توانم امروز کمکتان کنم؟"
+
+#: includes/Frontend/ChatWidget.php
+msgid "Unable to reach the assistant right now. Please try again."
+msgstr "در حال حاضر امکان برقراری ارتباط با دستیار وجود ندارد. لطفاً دوباره تلاش کنید."
+
+#: includes/Frontend/ChatWidget.php templates/admin/widgets.php
+msgid "AI Assistant"
+msgstr "دستیار هوشمند"
+
+#: includes/Frontend/ChatWidget.php templates/admin/widgets.php
+msgid "Online and ready to help"
+msgstr "آنلاین و آماده پاسخ‌گویی"
+
+#: includes/Frontend/ChatWidget.php templates/admin/widgets.php
+msgid "Type your message..."
+msgstr "پیام خود را بنویسید..."
+
+#: includes/Frontend/Shortcodes.php
+msgid "Tameshk Flow Form"
+msgstr "فرم تمشک فلو"
+
+#: includes/Frontend/Shortcodes.php
+msgid "Tameshk Flow Chat"
+msgstr "چت تمشک فلو"
+
+#: includes/Frontend/Shortcodes.php
+msgid "Tameshk Flow: Please provide a valid public URL in the shortcode."
+msgstr "تمشک فلو: لطفاً یک نشانی عمومی معتبر در کد کوتاه وارد کنید."
+
+#: includes/Webhooks/Dispatcher.php
+msgid "Automation connection not found."
+msgstr "اتصال اتوماسیون پیدا نشد."
+
+#: includes/Webhooks/Dispatcher.php
+msgid "Log record not found."
+msgstr "رکورد گزارش پیدا نشد."
+
+#: includes/Webhooks/Dispatcher.php
+msgid "Original automation no longer exists."
+msgstr "اتوماسیون اصلی دیگر وجود ندارد."
+
+#: includes/Webhooks/Dispatcher.php
+msgid "Original request payload could not be decoded for retry."
+msgstr "امکان خواندن داده درخواست اصلی برای ارسال مجدد وجود نداشت."
+
+#: includes/Webhooks/Dispatcher.php
+msgid "Webhook URL is empty or invalid."
+msgstr "نشانی وب‌هوک خالی یا نامعتبر است."
+
+#. translators: %d: HTTP status code returned by the remote webhook endpoint.
+#: includes/Webhooks/Dispatcher.php
+#, php-format
+msgid "Remote endpoint responded with HTTP %d."
+msgstr "سرور مقصد با کد HTTP %d پاسخ داد."
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Post Published"
+msgstr "انتشار نوشته"
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a new post is published."
+msgstr "هنگام انتشار یک نوشته جدید اجرا می‌شود."
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Post Updated"
+msgstr "به‌روزرسانی نوشته"
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when an already published post is updated."
+msgstr "هنگام ویرایش و به‌روزرسانی یک نوشته منتشرشده اجرا می‌شود."
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Comment Submitted"
+msgstr "ثبت دیدگاه جدید"
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a new comment is submitted on any post."
+msgstr "هنگام ثبت دیدگاه جدید روی هر نوشته اجرا می‌شود."
+
+#: includes/Webhooks/EventRegistry.php
+msgid "User Registered"
+msgstr "ثبت‌نام کاربر"
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a new user account is registered."
+msgstr "هنگام ثبت‌نام یک حساب کاربری جدید اجرا می‌شود."
+
+#: includes/Webhooks/EventRegistry.php
+msgid "User Logged In"
+msgstr "ورود کاربر"
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires whenever a user signs into WordPress."
+msgstr "هر بار که کاربری وارد وردپرس شود اجرا می‌شود."
+
+#: includes/Webhooks/EventRegistry.php
+msgid "New Order Created"
+msgstr "ثبت سفارش جدید"
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a new WooCommerce order is placed."
+msgstr "هنگام ثبت یک سفارش جدید در ووکامرس اجرا می‌شود."
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Order Status Changed"
+msgstr "تغییر وضعیت سفارش"
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a WooCommerce order transitions to a new status."
+msgstr "هنگام تغییر وضعیت یک سفارش ووکامرس اجرا می‌شود."
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Product Created or Updated"
+msgstr "ایجاد یا به‌روزرسانی محصول"
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a WooCommerce product is created or saved."
+msgstr "هنگام ایجاد یا ذخیره یک محصول ووکامرس اجرا می‌شود."
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Product Low Stock"
+msgstr "کمبود موجودی محصول"
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a WooCommerce product reaches its low stock threshold."
+msgstr "هنگام رسیدن موجودی محصول ووکامرس به آستانه کمبود موجودی اجرا می‌شود."
+
+#: includes/Webhooks/EventRegistry.php
+msgid "WordPress Core"
+msgstr "هسته وردپرس"
+
+#: includes/Webhooks/EventRegistry.php templates/admin/dashboard.php
+msgid "WooCommerce"
+msgstr "ووکامرس"
+
+#: templates/admin/automations.php templates/admin/dashboard.php
+msgid "Webhook Automations"
+msgstr "اتوماسیون‌های وب‌هوک"
+
+#: templates/admin/automations.php
+msgid "Trigger your Tameshk Flow workflows automatically when WordPress or WooCommerce events occur."
+msgstr "با وقوع رویدادهای وردپرس یا ووکامرس، گردش کارهای تمشک فلو را به‌صورت خودکار اجرا کنید."
+
+#: templates/admin/automations.php
+msgid "Create New Automation"
+msgstr "ایجاد اتوماسیون جدید"
+
+#: templates/admin/automations.php
+msgid "Edit Automation"
+msgstr "ویرایش اتوماسیون"
+
+#: templates/admin/automations.php
+msgid "Add New Automation"
+msgstr "افزودن اتوماسیون جدید"
+
+#: templates/admin/automations.php
+msgid "Automation Name"
+msgstr "نام اتوماسیون"
+
+#: templates/admin/automations.php
+msgid "e.g. Notify Telegram on New Order"
+msgstr "مثلاً: اطلاع‌رسانی در تلگرام هنگام سفارش جدید"
+
+#: templates/admin/automations.php
+msgid "WordPress / WooCommerce Event"
+msgstr "رویداد وردپرس / ووکامرس"
+
+#: templates/admin/automations.php
+msgid "(WooCommerce Required)"
+msgstr "(نیازمند ووکامرس)"
+
+#: templates/admin/automations.php
+msgid "Webhook URL (Production or Test)"
+msgstr "نشانی وب‌هوک (اصلی یا تست)"
+
+#: templates/admin/automations.php
+msgid "Paste either the Production or Test URL from Tameshk Flow. Both /webhook/ and /webhook-test/ endpoints are resolved automatically."
+msgstr "نشانی اصلی (Production) یا تست (Test) را از تمشک فلو وارد کنید. هر دو مسیر /webhook/ و /webhook-test/ به‌صورت خودکار تشخیص داده می‌شوند."
+
+#: templates/admin/automations.php
+msgid "HTTP Method"
+msgstr "متد HTTP"
+
+#: templates/admin/automations.php
+msgid "Authentication"
+msgstr "احراز هویت"
+
+#: templates/admin/automations.php
+msgid "None"
+msgstr "بدون احراز هویت"
+
+#: templates/admin/automations.php
+msgid "Bearer Token"
+msgstr "Bearer Token"
+
+#: templates/admin/automations.php
+msgid "Basic Auth"
+msgstr "Basic Auth"
+
+#: templates/admin/automations.php
+msgid "Saved securely (leave empty to keep)"
+msgstr "به‌صورت امن ذخیره شده (برای حفظ مقدار فعلی خالی بگذارید)"
+
+#: templates/admin/automations.php
+msgid "Enter Bearer Token"
+msgstr "مقدار Bearer Token را وارد کنید"
+
+#: templates/admin/automations.php
+msgid "Basic Auth Username"
+msgstr "نام کاربری Basic Auth"
+
+#: templates/admin/automations.php
+msgid "Basic Auth Password"
+msgstr "رمز عبور Basic Auth"
+
+#: templates/admin/automations.php
+msgid "Enter Password"
+msgstr "رمز عبور را وارد کنید"
+
+#: templates/admin/automations.php
+msgid "Custom Headers (Optional)"
+msgstr "هدرهای سفارشی (اختیاری)"
+
+#: templates/admin/automations.php
+msgid "One header per line in Key: Value format."
+msgstr "در هر خط یک هدر با قالب Key: Value وارد کنید."
+
+#: templates/admin/automations.php templates/admin/dashboard.php
+msgid "Active"
+msgstr "فعال"
+
+#: templates/admin/automations.php
+msgid "Immediately listen for this event and send data to Tameshk Flow."
+msgstr "بلافاصله این رویداد را رصد کرده و داده‌ها را به تمشک فلو ارسال کند."
+
+#: templates/admin/automations.php
+msgid "Update Automation"
+msgstr "به‌روزرسانی اتوماسیون"
+
+#: templates/admin/automations.php
+msgid "Save Automation"
+msgstr "ذخیره اتوماسیون"
+
+#: templates/admin/automations.php
+msgid "Configured Automations"
+msgstr "اتوماسیون‌های تعریف‌شده"
+
+#: templates/admin/automations.php
+msgid "No automations yet"
+msgstr "هنوز اتوماسیونی ساخته نشده است"
+
+#: templates/admin/automations.php
+msgid "Create your first webhook connection using the form to start automating WordPress with Tameshk Flow."
+msgstr "برای شروع خودکارسازی وردپرس با تمشک فلو، اولین اتصال وب‌هوک خود را از طریق فرم بسازید."
+
+#: templates/admin/automations.php
+msgid "Paused"
+msgstr "متوقف‌شده"
+
+#. translators: %s: Authentication method label (None, Bearer Token, Basic Auth).
+#: templates/admin/automations.php
+#, php-format
+msgid "Auth: %s"
+msgstr "احراز هویت: %s"
+
+#. translators: %d: Total number of times this automation has fired.
+#: templates/admin/automations.php
+#, php-format
+msgid "Triggers: %d"
+msgstr "تعداد اجرا: %d"
+
+#. translators: %s: UTC timestamp of the last trigger execution.
+#: templates/admin/automations.php
+#, php-format
+msgid "Last run: %s UTC"
+msgstr "آخرین اجرا: %s UTC"
+
+#: templates/admin/automations.php
+msgid "Send Test Payload"
+msgstr "ارسال داده تست"
+
+#: templates/admin/automations.php templates/admin/logs.php
+msgid "Test"
+msgstr "تست"
+
+#: templates/admin/automations.php
+msgid "Pause"
+msgstr "توقف"
+
+#: templates/admin/automations.php
+msgid "Enable"
+msgstr "فعال‌سازی"
+
+#: templates/admin/automations.php
+msgid "Edit"
+msgstr "ویرایش"
+
+#: templates/admin/automations.php
+msgid "Delete this automation permanently?"
+msgstr "آیا از حذف دائمی این اتوماسیون مطمئن هستید؟"
+
+#: templates/admin/automations.php
+msgid "Delete"
+msgstr "حذف"
+
+#: templates/admin/dashboard.php
+msgid "WordPress Automation Bridge"
+msgstr "پل ارتباطی هوشمند وردپرس"
+
+#: templates/admin/dashboard.php
+msgid "Automate your site,"
+msgstr "سایتت را خودکار کن،"
+
+#: templates/admin/dashboard.php
+msgid "simpler than ever"
+msgstr "ساده‌تر از همیشه"
+
+#: templates/admin/dashboard.php
+msgid "Send WordPress and WooCommerce events to Tameshk Flow workflows in real time, embed your AI chat assistant, and publish forms effortlessly."
+msgstr "رویدادهای وردپرس و ووکامرس را به‌صورت آنی به گردش کارهای تمشک فلو ارسال کنید، دستیار چت هوشمند خود را در سایت قرار دهید و فرم‌ها را به‌سادگی منتشر کنید."
+
+#: templates/admin/dashboard.php
+msgid "Manage Automations"
+msgstr "مدیریت اتوماسیون‌ها"
+
+#: templates/admin/dashboard.php
+msgid "Configure AI Chat"
+msgstr "تنظیم چت هوشمند"
+
+#: templates/admin/dashboard.php
+msgid "Active Automations"
+msgstr "اتوماسیون‌های فعال"
+
+#. translators: %d: Total number of configured automations.
+#: templates/admin/dashboard.php
+#, php-format
+msgid "of %d total"
+msgstr "از مجموع %d مورد"
+
+#: templates/admin/dashboard.php
+msgid "Total Executions"
+msgstr "کل اجراها"
+
+#. translators: %d: Number of successful webhook executions.
+#: templates/admin/dashboard.php
+#, php-format
+msgid "%d succeeded"
+msgstr "%d مورد موفق"
+
+#: templates/admin/dashboard.php
+msgid "AI Chat Widget"
+msgstr "ویجت چت هوشمند"
+
+#: templates/admin/dashboard.php
+msgid "Inactive"
+msgstr "غیرفعال"
+
+#: templates/admin/dashboard.php
+msgid "Floating assistant"
+msgstr "دستیار شناور"
+
+#: templates/admin/dashboard.php
+msgid "Detected"
+msgstr "فعال و شناسایی‌شده"
+
+#: templates/admin/dashboard.php
+msgid "Not Installed"
+msgstr "نصب نشده"
+
+#: templates/admin/dashboard.php
+msgid "Store event triggers"
+msgstr "رویدادهای فروشگاهی"
+
+#: templates/admin/dashboard.php
+msgid "Trigger your Tameshk Flow workflows whenever a post is published, a user registers, a comment is submitted, or a WooCommerce order changes status."
+msgstr "هر زمان نوشته‌ای منتشر شود، کاربری ثبت‌نام کند، دیدگاهی ثبت شود یا وضعیت سفارش ووکامرس تغییر کند، گردش کارهای تمشک فلو را اجرا کنید."
+
+#: templates/admin/dashboard.php
+msgid "Go to Automations"
+msgstr "رفتن به اتوماسیون‌ها"
+
+#: templates/admin/dashboard.php
+msgid "AI Chat & Form Embeds"
+msgstr "چت هوشمند و نمایش فرم‌ها"
+
+#: templates/admin/dashboard.php
+msgid "Connect your Tameshk Flow Chat Trigger directly as a floating site widget, or embed Chat and Form triggers anywhere with shortcodes."
+msgstr "تریگر چت تمشک فلو را مستقیماً به‌عنوان ویجت شناور به سایت متصل کنید یا چت و فرم‌ها را با کد کوتاه در هر صفحه‌ای قرار دهید."
+
+#: templates/admin/dashboard.php
+msgid "Open Chat & Forms"
+msgstr "ورود به بخش چت و فرم‌ها"
+
+#: templates/admin/dashboard.php
+msgid "Inspect webhook payloads, HTTP status codes, response bodies, and retry failed deliveries with one click."
+msgstr "داده‌های ارسالی وب‌هوک، کدهای وضعیت HTTP و پاسخ سرور را بررسی کنید و ارسال‌های ناموفق را با یک کلیک دوباره انجام دهید."
+
+#: templates/admin/dashboard.php
+msgid "View Logs"
+msgstr "مشاهده گزارش‌ها"
+
+#: templates/admin/layout-header.php
+msgid "Tameshk Flow Navigation"
+msgstr "منوی ناوبری تمشک فلو"
+
+#: templates/admin/layout-header.php
+msgid "Open Panel"
+msgstr "ورود به پنل"
+
+#: templates/admin/layout-header.php
+msgid "Dismiss notice"
+msgstr "بستن اعلان"
+
+#: templates/admin/logs.php
+msgid "Inspect outgoing webhook payloads, HTTP status codes, responses, and retry failed deliveries."
+msgstr "داده‌های وب‌هوک‌های ارسالی، کدهای وضعیت HTTP و پاسخ‌ها را بررسی کنید و ارسال‌های ناموفق را مجدداً تلاش کنید."
+
+#: templates/admin/logs.php
+msgid "All"
+msgstr "همه"
+
+#: templates/admin/logs.php
+msgid "Success"
+msgstr "موفق"
+
+#: templates/admin/logs.php
+msgid "Failed"
+msgstr "ناموفق"
+
+#: templates/admin/logs.php
+msgid "Clear all execution logs permanently?"
+msgstr "آیا از پاک کردن دائمی تمام گزارش‌های اجرا مطمئن هستید؟"
+
+#: templates/admin/logs.php
+msgid "Clear All"
+msgstr "پاک کردن همه"
+
+#. translators: %d: Numeric log record ID.
+#: templates/admin/logs.php
+#, php-format
+msgid "Log #%d Details"
+msgstr "جزئیات گزارش #%d"
+
+#. translators: %d: HTTP status code returned by the remote server.
+#: templates/admin/logs.php
+#, php-format
+msgid "Response Body (HTTP %d)"
+msgstr "بدنه پاسخ (HTTP %d)"
+
+#: templates/admin/logs.php
+msgid "Close"
+msgstr "بستن"
+
+#: templates/admin/logs.php
+msgid "Request Payload"
+msgstr "داده درخواست (Payload)"
+
+#: templates/admin/logs.php
+msgid "(Empty response)"
+msgstr "(پاسخ خالی)"
+
+#: templates/admin/logs.php
+msgid "No executions logged yet"
+msgstr "هنوز گزارشی ثبت نشده است"
+
+#: templates/admin/logs.php
+msgid "Run a test webhook from Automations or trigger an event on your site to see logs here."
+msgstr "برای مشاهده گزارش‌ها در اینجا، یک وب‌هوک تست از بخش اتوماسیون‌ها ارسال کنید یا رویدادی در سایت ایجاد کنید."
+
+#: templates/admin/logs.php
+msgid "Status"
+msgstr "وضعیت"
+
+#: templates/admin/logs.php
+msgid "Automation & Event"
+msgstr "اتوماسیون و رویداد"
+
+#: templates/admin/logs.php
+msgid "HTTP / Duration"
+msgstr "کد HTTP / زمان"
+
+#: templates/admin/logs.php
+msgid "Time (UTC)"
+msgstr "زمان (UTC)"
+
+#: templates/admin/logs.php
+msgid "Actions"
+msgstr "عملیات"
+
+#. translators: %d: Request duration in milliseconds.
+#: templates/admin/logs.php
+#, php-format
+msgid "%d ms"
+msgstr "%d میلی‌ثانیه"
+
+#: templates/admin/logs.php
+msgid "Inspect"
+msgstr "بررسی"
+
+#: templates/admin/logs.php
+msgid "Retry Delivery"
+msgstr "ارسال مجدد"
+
+#: templates/admin/logs.php
+msgid "Delete Log"
+msgstr "حذف گزارش"
+
+#: templates/admin/logs.php
+msgid "Previous"
+msgstr "قبلی"
+
+#. translators: 1: Current page number, 2: Total number of pages.
+#: templates/admin/logs.php
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr "صفحه %1$d از %2$d"
+
+#: templates/admin/logs.php
+msgid "Next"
+msgstr "بعدی"
+
+#: templates/admin/settings.php
+msgid "General Settings"
+msgstr "تنظیمات عمومی"
+
+#: templates/admin/settings.php
+msgid "Configure connection defaults, logging retention, and uninstall behavior."
+msgstr "پیکربندی پیش‌فرض‌های اتصال، مدت نگهداری گزارش‌ها و رفتار هنگام حذف افزونه."
+
+#: templates/admin/settings.php
+msgid "Tameshk Flow Instance URL"
+msgstr "نشانی سامانه تمشک فلو"
+
+#: templates/admin/settings.php
+msgid "Default cloud URL is https://tameshkflow.ir. Change only if you self-host Tameshk Flow."
+msgstr "نشانی پیش‌فرض نسخه ابری https://tameshkflow.ir است. تنها در صورتی تغییر دهید که تمشک فلو را روی سرور شخصی میزبانی می‌کنید."
+
+#: templates/admin/settings.php
+msgid "Webhook Timeout (Seconds)"
+msgstr "مهلت زمانی وب‌هوک (ثانیه)"
+
+#: templates/admin/settings.php
+msgid "Allowed range: 5 to 60 seconds."
+msgstr "بازه مجاز: ۵ تا ۶۰ ثانیه."
+
+#: templates/admin/settings.php
+msgid "Log Retention (Days)"
+msgstr "مدت نگهداری گزارش‌ها (روز)"
+
+#: templates/admin/settings.php
+msgid "Logs older than this will be pruned automatically daily."
+msgstr "گزارش‌های قدیمی‌تر از این بازه به‌صورت روزانه و خودکار پاک‌سازی می‌شوند."
+
+#: templates/admin/settings.php
+msgid "Record execution logs"
+msgstr "ثبت گزارش اجراها"
+
+#: templates/admin/settings.php
+msgid "Save webhook request payloads, HTTP status codes, and responses for debugging."
+msgstr "ذخیره داده‌های درخواست وب‌هوک، کدهای وضعیت HTTP و پاسخ‌ها برای عیب‌یابی."
+
+#: templates/admin/settings.php
+msgid "Delete all plugin data on uninstall"
+msgstr "حذف کامل داده‌های افزونه هنگام پاک کردن"
+
+#: templates/admin/settings.php
+msgid "When enabled, uninstalling the plugin permanently removes all automations, logs, and settings."
+msgstr "در صورت فعال بودن، با حذف کامل افزونه تمام اتوماسیون‌ها، گزارش‌ها و تنظیمات به‌صورت دائمی پاک می‌شوند."
+
+#: templates/admin/settings.php
+msgid "Save Settings"
+msgstr "ذخیره تنظیمات"
+
+#: templates/admin/widgets.php
+msgid "AI Chat Widget & Shortcodes"
+msgstr "ویجت چت هوشمند و کدهای کوتاه"
+
+#: templates/admin/widgets.php
+msgid "Connect your Tameshk Flow Chat and Form triggers directly to your WordPress site."
+msgstr "تریگرهای چت و فرم تمشک فلو را مستقیماً به سایت وردپرسی خود متصل کنید."
+
+#: templates/admin/widgets.php
+msgid "Floating AI Chat Widget"
+msgstr "ویجت چت هوشمند شناور"
+
+#: templates/admin/widgets.php
+msgid "Enable floating chat widget"
+msgstr "فعال‌سازی ویجت چت شناور"
+
+#: templates/admin/widgets.php
+msgid "Display the Tameshk Flow AI assistant bubble in the corner of your site."
+msgstr "نمایش دکمه شناور دستیار هوشمند تمشک فلو در گوشه سایت."
+
+#: templates/admin/widgets.php
+msgid "Tameshk Flow Chat URL"
+msgstr "نشانی چت تمشک فلو"
+
+#: templates/admin/widgets.php
+msgid "Copy the Public Chat URL from your \"On Chat Message\" trigger node in Tameshk Flow."
+msgstr "نشانی عمومی چت (Public Chat URL) را از نود تریگر «On Chat Message» در تمشک فلو کپی کنید."
+
+#: templates/admin/widgets.php
+msgid "Widget Display Mode"
+msgstr "حالت نمایش ویجت"
+
+#: templates/admin/widgets.php
+msgid "Tameshk Flow Embedded Chat (Built-in Responsive UI)"
+msgstr "چت تعبیه‌شده تمشک فلو (رابط واکنش‌گرای داخلی)"
+
+#: templates/admin/widgets.php
+msgid "Native WordPress Light Widget (Proxy API)"
+msgstr "ویجت سبک بومی وردپرس (پروکسی API)"
+
+#: templates/admin/widgets.php
+msgid "Embedded mode loads your Tameshk Flow chat page directly inside the floating corner popup."
+msgstr "در حالت تعبیه‌شده، صفحه چت تمشک فلو مستقیماً درون پنجره شناور گوشه سایت بارگذاری می‌شود."
+
+#: templates/admin/widgets.php
+msgid "Chat Theme"
+msgstr "پوسته چت"
+
+#: templates/admin/widgets.php
+msgid "Match Website Theme (Auto)"
+msgstr "هماهنگ با پوسته سایت (خودکار)"
+
+#: templates/admin/widgets.php
+msgid "Light Mode"
+msgstr "حالت روشن"
+
+#: templates/admin/widgets.php
+msgid "Dark Mode"
+msgstr "حالت تیره"
+
+#: templates/admin/widgets.php
+msgid "Widget Title"
+msgstr "عنوان ویجت"
+
+#: templates/admin/widgets.php
+msgid "Subtitle"
+msgstr "زیرعنوان"
+
+#: templates/admin/widgets.php
+msgid "Welcome Message"
+msgstr "پیام خوش‌آمدگویی"
+
+#: templates/admin/widgets.php
+msgid "Input Placeholder"
+msgstr "متن راهنمای کادر پیام"
+
+#: templates/admin/widgets.php
+msgid "Launcher Color"
+msgstr "رنگ دکمه شناور"
+
+#: templates/admin/widgets.php
+msgid "Bubble Position"
+msgstr "موقعیت دکمه شناور"
+
+#: templates/admin/widgets.php
+msgid "Bottom Right"
+msgstr "پایین راست"
+
+#: templates/admin/widgets.php
+msgid "Bottom Left"
+msgstr "پایین چپ"
+
+#: templates/admin/widgets.php
+msgid "Visibility"
+msgstr "نمایش در صفحات"
+
+#: templates/admin/widgets.php
+msgid "All Pages"
+msgstr "همه صفحات"
+
+#: templates/admin/widgets.php
+msgid "Only Selected Pages"
+msgstr "فقط برگه‌های انتخاب‌شده"
+
+#: templates/admin/widgets.php
+msgid "Exclude Selected Pages"
+msgstr "به‌جز برگه‌های انتخاب‌شده"
+
+#: templates/admin/widgets.php
+msgid "Select Pages"
+msgstr "انتخاب برگه‌ها"
+
+#: templates/admin/widgets.php
+msgid "Save Widget Settings"
+msgstr "ذخیره تنظیمات ویجت"
+
+#: templates/admin/widgets.php
+msgid "Form Embed Shortcode"
+msgstr "کد کوتاه نمایش فرم"
+
+#: templates/admin/widgets.php
+msgid "Embed any Tameshk Flow \"On Form Submission\" trigger inside pages or posts using this shortcode:"
+msgstr "با استفاده از این کد کوتاه، هر تریگر «On Form Submission» تمشک فلو را درون برگه‌ها یا نوشته‌ها نمایش دهید:"
+
+#: templates/admin/widgets.php
+msgid "Inline Chat Shortcode"
+msgstr "کد کوتاه چت درون‌صفحه‌ای"
+
+#: templates/admin/widgets.php
+msgid "Place an inline AI chat box directly inside any page content:"
+msgstr "باکس چت هوشمند را مستقیماً درون محتوای هر صفحه‌ای قرار دهید:"
+
+#: templates/admin/widgets.php
+msgid "If you omit the url attribute, the default Chat URL saved on the left will be used automatically."
+msgstr "اگر ویژگی url را وارد نکنید، به‌صورت خودکار از نشانی چت پیش‌فرض ذخیره‌شده در فرم تنظیمات استفاده می‌شود."
+
+#: templates/frontend/chat-widget.php
+msgid "Close chat"
+msgstr "بستن چت"
+
+#: templates/frontend/chat-widget.php
+msgid "Start new conversation"
+msgstr "شروع گفت‌وگوی جدید"
+
+#: templates/frontend/chat-widget.php
+msgid "New Chat"
+msgstr "گفت‌وگوی جدید"
+
+#: templates/frontend/chat-widget.php
+msgid "Send message"
+msgstr "ارسال پیام"

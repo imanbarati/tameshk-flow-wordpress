@@ -192,8 +192,15 @@ $tameshkflow_edit_headers_text = implode( "\n", $tameshkflow_headers_lines );
                             </div>
                             <div class="tf-conn-meta">
 								<?php
-								/* translators: %s: Authentication method label (NONE, BEARER, BASIC). */
-								$tameshkflow_auth_text = sprintf( __( 'Auth: %s', 'tameshk-flow' ), strtoupper( (string) $tameshkflow_conn['auth_type'] ) );
+								$tameshkflow_auth_labels = array(
+									'none'   => __( 'None', 'tameshk-flow' ),
+									'bearer' => __( 'Bearer Token', 'tameshk-flow' ),
+									'basic'  => __( 'Basic Auth', 'tameshk-flow' ),
+								);
+								$tameshkflow_auth_key    = (string) ( $tameshkflow_conn['auth_type'] ?? 'none' );
+								$tameshkflow_auth_label  = $tameshkflow_auth_labels[ $tameshkflow_auth_key ] ?? strtoupper( $tameshkflow_auth_key );
+								/* translators: %s: Authentication method label (None, Bearer Token, Basic Auth). */
+								$tameshkflow_auth_text = sprintf( __( 'Auth: %s', 'tameshk-flow' ), $tameshkflow_auth_label );
 								/* translators: %d: Total number of times this automation has fired. */
 								$tameshkflow_triggers_text = sprintf( __( 'Triggers: %d', 'tameshk-flow' ), (int) $tameshkflow_conn['trigger_count'] );
 								?>

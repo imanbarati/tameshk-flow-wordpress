@@ -1,0 +1,906 @@
+# Copyright (C) 2026 Tameshk Flow
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Tameshk Flow 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tameshk-flow\n"
+"POT-Creation-Date: 2026-12-12 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: tameshk-flow\n"
+
+#. Plugin Name of the plugin
+#: tameshk-flow.php includes/Admin/Menu.php templates/admin/layout-header.php
+msgid "Tameshk Flow"
+msgstr ""
+
+#. Description of the plugin
+#: tameshk-flow.php
+msgid "Connect WordPress and WooCommerce events to Tameshk Flow webhooks, embed AI chat widgets, and display Tameshk Flow forms."
+msgstr ""
+
+#: includes/Admin/Assets.php
+msgid "Copied!"
+msgstr ""
+
+#: includes/Admin/Assets.php templates/admin/widgets.php
+msgid "Copy"
+msgstr ""
+
+#: includes/Admin/AutomationsController.php
+msgid "Please provide a valid name, trigger event, and webhook URL."
+msgstr ""
+
+#: includes/Admin/AutomationsController.php
+msgid "Automation updated successfully."
+msgstr ""
+
+#: includes/Admin/AutomationsController.php
+msgid "Automation not found or could not be updated."
+msgstr ""
+
+#: includes/Admin/AutomationsController.php
+msgid "Automation created successfully."
+msgstr ""
+
+#: includes/Admin/AutomationsController.php
+msgid "Failed to create automation."
+msgstr ""
+
+#: includes/Admin/AutomationsController.php
+msgid "Automation enabled."
+msgstr ""
+
+#: includes/Admin/AutomationsController.php
+msgid "Automation paused."
+msgstr ""
+
+#: includes/Admin/AutomationsController.php
+msgid "Automation deleted."
+msgstr ""
+
+#. translators: 1: HTTP response status code, 2: Request duration in milliseconds.
+#: includes/Admin/AutomationsController.php
+#, php-format
+msgid "Test payload delivered successfully (HTTP %1$d in %2$d ms)."
+msgstr ""
+
+#. translators: %s: Error message returned from test webhook delivery.
+#: includes/Admin/AutomationsController.php
+#, php-format
+msgid "Test delivery failed: %s"
+msgstr ""
+
+#: includes/Admin/AutomationsController.php includes/Admin/LogsController.php
+msgid "Unknown error."
+msgstr ""
+
+#: includes/Admin/AutomationsController.php includes/Admin/LogsController.php
+#: includes/Admin/SettingsController.php
+msgid "Unauthorized action."
+msgstr ""
+
+#. translators: 1: HTTP response status code, 2: Request duration in milliseconds.
+#: includes/Admin/LogsController.php
+#, php-format
+msgid "Webhook retried successfully (HTTP %1$d in %2$d ms)."
+msgstr ""
+
+#. translators: %s: Error message returned from webhook retry.
+#: includes/Admin/LogsController.php
+#, php-format
+msgid "Retry failed: %s"
+msgstr ""
+
+#: includes/Admin/LogsController.php
+msgid "Log entry deleted."
+msgstr ""
+
+#: includes/Admin/LogsController.php
+msgid "All execution logs cleared."
+msgstr ""
+
+#: includes/Admin/Menu.php includes/Admin/PageRenderer.php
+msgid "Dashboard"
+msgstr ""
+
+#: includes/Admin/Menu.php includes/Admin/PageRenderer.php
+msgid "Automations"
+msgstr ""
+
+#: includes/Admin/Menu.php includes/Admin/PageRenderer.php
+msgid "Chat & Forms"
+msgstr ""
+
+#: includes/Admin/Menu.php templates/admin/dashboard.php
+#: templates/admin/logs.php
+msgid "Execution Logs"
+msgstr ""
+
+#: includes/Admin/Menu.php includes/Admin/PageRenderer.php
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/PageRenderer.php
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/Admin/PageRenderer.php
+msgid "Logs"
+msgstr ""
+
+#: includes/Admin/SettingsController.php
+msgid "Settings saved successfully."
+msgstr ""
+
+#: includes/Admin/SettingsController.php
+msgid "Please enter a valid Tameshk Flow Chat URL before enabling the floating chat widget."
+msgstr ""
+
+#: includes/Admin/SettingsController.php
+msgid "Chat widget settings saved successfully."
+msgstr ""
+
+#: includes/Frontend/ChatProxy.php
+msgid "Chat widget is not active."
+msgstr ""
+
+#: includes/Frontend/ChatProxy.php
+msgid "Native chat proxy is not enabled."
+msgstr ""
+
+#: includes/Frontend/ChatProxy.php
+msgid "Chat endpoint is not configured."
+msgstr ""
+
+#: includes/Frontend/ChatProxy.php
+msgid "Too many messages. Please wait a moment before trying again."
+msgstr ""
+
+#: includes/Frontend/ChatProxy.php
+msgid "Message cannot be empty."
+msgstr ""
+
+#: includes/Frontend/ChatProxy.php
+msgid "Could not connect to the AI assistant."
+msgstr ""
+
+#: includes/Frontend/ChatProxy.php
+msgid "The AI assistant returned an error. Please try again."
+msgstr ""
+
+#: includes/Frontend/ChatProxy.php
+msgid "Your message was received."
+msgstr ""
+
+#: includes/Frontend/ChatWidget.php templates/admin/widgets.php
+msgid "Hello! How can I help you today?"
+msgstr ""
+
+#: includes/Frontend/ChatWidget.php
+msgid "Unable to reach the assistant right now. Please try again."
+msgstr ""
+
+#: includes/Frontend/ChatWidget.php templates/admin/widgets.php
+msgid "AI Assistant"
+msgstr ""
+
+#: includes/Frontend/ChatWidget.php templates/admin/widgets.php
+msgid "Online and ready to help"
+msgstr ""
+
+#: includes/Frontend/ChatWidget.php templates/admin/widgets.php
+msgid "Type your message..."
+msgstr ""
+
+#: includes/Frontend/Shortcodes.php
+msgid "Tameshk Flow Form"
+msgstr ""
+
+#: includes/Frontend/Shortcodes.php
+msgid "Tameshk Flow Chat"
+msgstr ""
+
+#: includes/Frontend/Shortcodes.php
+msgid "Tameshk Flow: Please provide a valid public URL in the shortcode."
+msgstr ""
+
+#: includes/Webhooks/Dispatcher.php
+msgid "Automation connection not found."
+msgstr ""
+
+#: includes/Webhooks/Dispatcher.php
+msgid "Log record not found."
+msgstr ""
+
+#: includes/Webhooks/Dispatcher.php
+msgid "Original automation no longer exists."
+msgstr ""
+
+#: includes/Webhooks/Dispatcher.php
+msgid "Original request payload could not be decoded for retry."
+msgstr ""
+
+#: includes/Webhooks/Dispatcher.php
+msgid "Webhook URL is empty or invalid."
+msgstr ""
+
+#. translators: %d: HTTP status code returned by the remote webhook endpoint.
+#: includes/Webhooks/Dispatcher.php
+#, php-format
+msgid "Remote endpoint responded with HTTP %d."
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Post Published"
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a new post is published."
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Post Updated"
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when an already published post is updated."
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Comment Submitted"
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a new comment is submitted on any post."
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "User Registered"
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a new user account is registered."
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "User Logged In"
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires whenever a user signs into WordPress."
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "New Order Created"
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a new WooCommerce order is placed."
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Order Status Changed"
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a WooCommerce order transitions to a new status."
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Product Created or Updated"
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a WooCommerce product is created or saved."
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Product Low Stock"
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "Fires when a WooCommerce product reaches its low stock threshold."
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php
+msgid "WordPress Core"
+msgstr ""
+
+#: includes/Webhooks/EventRegistry.php templates/admin/dashboard.php
+msgid "WooCommerce"
+msgstr ""
+
+#: templates/admin/automations.php templates/admin/dashboard.php
+msgid "Webhook Automations"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Trigger your Tameshk Flow workflows automatically when WordPress or WooCommerce events occur."
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Create New Automation"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Edit Automation"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Add New Automation"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Automation Name"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "e.g. Notify Telegram on New Order"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "WordPress / WooCommerce Event"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "(WooCommerce Required)"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Webhook URL (Production or Test)"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Paste either the Production or Test URL from Tameshk Flow. Both /webhook/ and /webhook-test/ endpoints are resolved automatically."
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "HTTP Method"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Authentication"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "None"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Bearer Token"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Basic Auth"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Saved securely (leave empty to keep)"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Enter Bearer Token"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Basic Auth Username"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Basic Auth Password"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Enter Password"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Custom Headers (Optional)"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "One header per line in Key: Value format."
+msgstr ""
+
+#: templates/admin/automations.php templates/admin/dashboard.php
+msgid "Active"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Immediately listen for this event and send data to Tameshk Flow."
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Update Automation"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Save Automation"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Configured Automations"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "No automations yet"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Create your first webhook connection using the form to start automating WordPress with Tameshk Flow."
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Paused"
+msgstr ""
+
+#. translators: %s: Authentication method label (None, Bearer Token, Basic Auth).
+#: templates/admin/automations.php
+#, php-format
+msgid "Auth: %s"
+msgstr ""
+
+#. translators: %d: Total number of times this automation has fired.
+#: templates/admin/automations.php
+#, php-format
+msgid "Triggers: %d"
+msgstr ""
+
+#. translators: %s: UTC timestamp of the last trigger execution.
+#: templates/admin/automations.php
+#, php-format
+msgid "Last run: %s UTC"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Send Test Payload"
+msgstr ""
+
+#: templates/admin/automations.php templates/admin/logs.php
+msgid "Test"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Pause"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Enable"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Edit"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Delete this automation permanently?"
+msgstr ""
+
+#: templates/admin/automations.php
+msgid "Delete"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "WordPress Automation Bridge"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Automate your site,"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "simpler than ever"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Send WordPress and WooCommerce events to Tameshk Flow workflows in real time, embed your AI chat assistant, and publish forms effortlessly."
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Manage Automations"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Configure AI Chat"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Active Automations"
+msgstr ""
+
+#. translators: %d: Total number of configured automations.
+#: templates/admin/dashboard.php
+#, php-format
+msgid "of %d total"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Total Executions"
+msgstr ""
+
+#. translators: %d: Number of successful webhook executions.
+#: templates/admin/dashboard.php
+#, php-format
+msgid "%d succeeded"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "AI Chat Widget"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Inactive"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Floating assistant"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Detected"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Not Installed"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Store event triggers"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Trigger your Tameshk Flow workflows whenever a post is published, a user registers, a comment is submitted, or a WooCommerce order changes status."
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Go to Automations"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "AI Chat & Form Embeds"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Connect your Tameshk Flow Chat Trigger directly as a floating site widget, or embed Chat and Form triggers anywhere with shortcodes."
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Open Chat & Forms"
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "Inspect webhook payloads, HTTP status codes, response bodies, and retry failed deliveries with one click."
+msgstr ""
+
+#: templates/admin/dashboard.php
+msgid "View Logs"
+msgstr ""
+
+#: templates/admin/layout-header.php
+msgid "Tameshk Flow Navigation"
+msgstr ""
+
+#: templates/admin/layout-header.php
+msgid "Open Panel"
+msgstr ""
+
+#: templates/admin/layout-header.php
+msgid "Dismiss notice"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Inspect outgoing webhook payloads, HTTP status codes, responses, and retry failed deliveries."
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "All"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Success"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Failed"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Clear all execution logs permanently?"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Clear All"
+msgstr ""
+
+#. translators: %d: Numeric log record ID.
+#: templates/admin/logs.php
+#, php-format
+msgid "Log #%d Details"
+msgstr ""
+
+#. translators: %d: HTTP status code returned by the remote server.
+#: templates/admin/logs.php
+#, php-format
+msgid "Response Body (HTTP %d)"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Close"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Request Payload"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "(Empty response)"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "No executions logged yet"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Run a test webhook from Automations or trigger an event on your site to see logs here."
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Status"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Automation & Event"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "HTTP / Duration"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Time (UTC)"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Actions"
+msgstr ""
+
+#. translators: %d: Request duration in milliseconds.
+#: templates/admin/logs.php
+#, php-format
+msgid "%d ms"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Inspect"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Retry Delivery"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Delete Log"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Previous"
+msgstr ""
+
+#. translators: 1: Current page number, 2: Total number of pages.
+#: templates/admin/logs.php
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: templates/admin/logs.php
+msgid "Next"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "General Settings"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Configure connection defaults, logging retention, and uninstall behavior."
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Tameshk Flow Instance URL"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Default cloud URL is https://tameshkflow.ir. Change only if you self-host Tameshk Flow."
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Webhook Timeout (Seconds)"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Allowed range: 5 to 60 seconds."
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Log Retention (Days)"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Logs older than this will be pruned automatically daily."
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Record execution logs"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Save webhook request payloads, HTTP status codes, and responses for debugging."
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Delete all plugin data on uninstall"
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "When enabled, uninstalling the plugin permanently removes all automations, logs, and settings."
+msgstr ""
+
+#: templates/admin/settings.php
+msgid "Save Settings"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "AI Chat Widget & Shortcodes"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Connect your Tameshk Flow Chat and Form triggers directly to your WordPress site."
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Floating AI Chat Widget"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Enable floating chat widget"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Display the Tameshk Flow AI assistant bubble in the corner of your site."
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Tameshk Flow Chat URL"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Copy the Public Chat URL from your \"On Chat Message\" trigger node in Tameshk Flow."
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Widget Display Mode"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Tameshk Flow Embedded Chat (Built-in Responsive UI)"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Native WordPress Light Widget (Proxy API)"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Embedded mode loads your Tameshk Flow chat page directly inside the floating corner popup."
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Chat Theme"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Match Website Theme (Auto)"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Light Mode"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Dark Mode"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Widget Title"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Subtitle"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Welcome Message"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Input Placeholder"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Launcher Color"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Bubble Position"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Bottom Right"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Bottom Left"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Visibility"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "All Pages"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Only Selected Pages"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Exclude Selected Pages"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Select Pages"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Save Widget Settings"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Form Embed Shortcode"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Embed any Tameshk Flow \"On Form Submission\" trigger inside pages or posts using this shortcode:"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Inline Chat Shortcode"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "Place an inline AI chat box directly inside any page content:"
+msgstr ""
+
+#: templates/admin/widgets.php
+msgid "If you omit the url attribute, the default Chat URL saved on the left will be used automatically."
+msgstr ""
+
+#: templates/frontend/chat-widget.php
+msgid "Close chat"
+msgstr ""
+
+#: templates/frontend/chat-widget.php
+msgid "Start new conversation"
+msgstr ""
+
+#: templates/frontend/chat-widget.php
+msgid "New Chat"
+msgstr ""
+
+#: templates/frontend/chat-widget.php
+msgid "Send message"
+msgstr ""

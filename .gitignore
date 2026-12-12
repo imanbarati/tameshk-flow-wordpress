@@ -22,7 +22,11 @@ vendor/
 *.zip
 *.tar.gz
 
+languages/*.l10n.php
+
 # Logs & Environment
 *.log
 .env
 .env.*
+
+git-diff.txt
