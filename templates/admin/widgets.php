@@ -125,8 +125,8 @@ $tameshkflow_chat_enabled   = ! empty( $tameshkflow_settings['chat_enabled'] );
             <div class="tf-field">
                 <label for="tf_chat_primary_color" class="tf-label"><?php echo esc_html__( 'Launcher Color', 'tameshk-flow' ); ?></label>
                 <div class="tf-color-row">
-                    <input type="color" id="tf_chat_primary_color" name="chat_primary_color" class="tf-color-input" value="<?php echo esc_attr( (string) ( $tameshkflow_settings['chat_primary_color'] ?? '#E11D48' ) ); ?>">
-                    <span class="tf-color-hex tf-ltr" data-tf-color-preview><?php echo esc_html( (string) ( $tameshkflow_settings['chat_primary_color'] ?? '#E11D48' ) ); ?></span>
+                    <input type="color" id="tf_chat_primary_color" name="chat_primary_color" class="tf-color-input" value="<?php echo esc_attr( (string) ( $tameshkflow_settings['chat_primary_color'] ?? '#334155' ) ); ?>">
+                    <span class="tf-color-hex tf-ltr" data-tf-color-preview><?php echo esc_html( (string) ( $tameshkflow_settings['chat_primary_color'] ?? '#334155' ) ); ?></span>
                 </div>
             </div>
 
