@@ -33,7 +33,7 @@ $tameshkflow_edit_headers_text = implode( "\n", $tameshkflow_headers_lines );
 <div class="tf-page-header">
     <div>
         <h1 class="tf-page-title"><?php echo esc_html__( 'Webhook Automations', 'tameshk-flow' ); ?></h1>
-        <p class="tf-page-subtitle"><?php echo esc_html__( 'Trigger your Tameshk Flow workflows automatically when WordPress or WooCommerce events occur.', 'tameshk-flow' ); ?></p>
+        <p class="tf-page-subtitle"><?php echo esc_html__( 'Trigger your configured workflows automatically when WordPress or WooCommerce events occur.', 'tameshk-flow' ); ?></p>
     </div>
 	<?php if ( $tameshkflow_is_editing ) : ?>
         <a href="<?php echo esc_url( admin_url( 'admin.php?page=tameshk-flow-automations' ) ); ?>" class="tf-btn tf-btn-secondary tf-btn-sm">
@@ -81,8 +81,8 @@ $tameshkflow_edit_headers_text = implode( "\n", $tameshkflow_headers_lines );
 
         <div class="tf-field">
             <label for="tf_conn_url" class="tf-label"><?php echo esc_html__( 'Webhook URL (Production or Test)', 'tameshk-flow' ); ?></label>
-            <input type="url" id="tf_conn_url" name="webhook_url" class="tf-input tf-ltr" value="<?php echo esc_attr( $tameshkflow_edit_url ); ?>" placeholder="https://tameshkflow.ir/webhook/..." required>
-            <p class="tf-help"><?php echo esc_html__( 'Paste either the Production or Test URL from Tameshk Flow. Both /webhook/ and /webhook-test/ endpoints are resolved automatically.', 'tameshk-flow' ); ?></p>
+            <input type="url" id="tf_conn_url" name="webhook_url" class="tf-input tf-ltr" value="<?php echo esc_attr( $tameshkflow_edit_url ); ?>" placeholder="https://your-server.example/webhook/..." required>
+            <p class="tf-help"><?php echo esc_html__( 'Paste a Production or Test webhook URL from your automation service. Both /webhook/ and /webhook-test/ endpoints are resolved automatically.', 'tameshk-flow' ); ?></p>
         </div>
 
         <div class="tf-field-row">
@@ -134,7 +134,7 @@ $tameshkflow_edit_headers_text = implode( "\n", $tameshkflow_headers_lines );
             </label>
             <div>
                 <strong><?php echo esc_html__( 'Active', 'tameshk-flow' ); ?></strong>
-                <p class="tf-help"><?php echo esc_html__( 'Immediately listen for this event and send data to Tameshk Flow.', 'tameshk-flow' ); ?></p>
+                <p class="tf-help"><?php echo esc_html__( 'Immediately listen for this event and send data to your configured webhook endpoint.', 'tameshk-flow' ); ?></p>
             </div>
         </div>
 
@@ -157,7 +157,7 @@ $tameshkflow_edit_headers_text = implode( "\n", $tameshkflow_headers_lines );
             <div class="tf-empty-state tf-empty-compact">
                 <div class="tf-empty-icon"><?php Icon::render( 'plug-connected', 24 ); ?></div>
                 <h3><?php echo esc_html__( 'No automations yet', 'tameshk-flow' ); ?></h3>
-                <p><?php echo esc_html__( 'Create your first webhook connection using the form to start automating WordPress with Tameshk Flow.', 'tameshk-flow' ); ?></p>
+                <p><?php echo esc_html__( 'Create your first webhook connection to start automating WordPress.', 'tameshk-flow' ); ?></p>
             </div>
 		<?php else : ?>
             <div class="tf-list">
