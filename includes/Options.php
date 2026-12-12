@@ -13,12 +13,12 @@ final class Options {
 
 	public static function defaults(): array {
 		return array(
-			'app_url'                  => 'https://tameshkflow.ir',
+			'app_url'                  => '',
 			'request_timeout'          => 15,
 			'log_retention_days'       => 14,
 			'enable_logs'              => 1,
 			'chat_enabled'             => 0,
-			'chat_widget_mode'         => 'embed',
+			'chat_widget_mode'         => 'native',
 			'chat_theme'               => 'auto',
 			'chat_webhook_url'         => '',
 			'chat_provider'            => 'local_openai',
