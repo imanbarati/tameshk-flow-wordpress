@@ -28,12 +28,14 @@ $tameshkflow_notice       = is_array( $tameshkflow_view['notice'] ?? null ) ? $t
 				<?php endforeach; ?>
             </nav>
 
-            <div class="tf-topbar-actions">
-                <a href="<?php echo esc_url( $tameshkflow_app_url ); ?>" target="_blank" rel="noopener noreferrer" class="tf-btn tf-btn-primary tf-btn-sm">
-                    <span><?php echo esc_html__( 'Open Panel', 'tameshk-flow' ); ?></span>
-					<?php Icon::render( 'external-link', 15 ); ?>
-                </a>
-            </div>
+            <?php if ( $tameshkflow_app_url !== '' ) : ?>
+                <div class="tf-topbar-actions">
+                    <a href="<?php echo esc_url( $tameshkflow_app_url ); ?>" target="_blank" rel="noopener noreferrer" class="tf-btn tf-btn-primary tf-btn-sm">
+                        <span><?php echo esc_html__( 'Open Panel', 'tameshk-flow' ); ?></span>
+                        <?php Icon::render( 'external-link', 15 ); ?>
+                    </a>
+                </div>
+            <?php endif; ?>
         </header>
 
 		<?php if ( is_array( $tameshkflow_notice ) && ! empty( $tameshkflow_notice['message'] ) ) : ?>
