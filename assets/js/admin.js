@@ -135,6 +135,11 @@
             var enabledCheckbox = document.getElementById('tf_chat_enabled');
             var syncProvider = function () {
                 var provider = providerSelect.value;
+                var modeSelect = document.getElementById('tf_chat_widget_mode');
+                if (provider === 'local_openai' && modeSelect && modeSelect.value !== 'native') {
+                    modeSelect.value = 'native';
+                    modeSelect.dispatchEvent(new Event('change', { bubbles: true }));
+                }
                 document.querySelectorAll('[data-tf-provider-panel]').forEach(function (panel) {
                     panel.classList.toggle('tf-hidden', panel.getAttribute('data-tf-provider-panel') !== provider);
                 });
