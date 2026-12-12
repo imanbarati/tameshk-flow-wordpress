@@ -66,7 +66,7 @@ final class SettingsController {
 			'chat_subtitle'        => isset( $_POST['chat_subtitle'] ) ? sanitize_text_field( wp_unslash( $_POST['chat_subtitle'] ) ) : '',
 			'chat_welcome_message' => isset( $_POST['chat_welcome_message'] ) ? sanitize_textarea_field( wp_unslash( $_POST['chat_welcome_message'] ) ) : '',
 			'chat_placeholder'     => isset( $_POST['chat_placeholder'] ) ? sanitize_text_field( wp_unslash( $_POST['chat_placeholder'] ) ) : '',
-			'chat_primary_color'   => isset( $_POST['chat_primary_color'] ) ? sanitize_hex_color( wp_unslash( $_POST['chat_primary_color'] ) ) : '#E11D48',
+			'chat_primary_color'   => isset( $_POST['chat_primary_color'] ) ? sanitize_hex_color( wp_unslash( $_POST['chat_primary_color'] ) ) : '#334155',
 			'chat_position'        => isset( $_POST['chat_position'] ) ? sanitize_key( wp_unslash( $_POST['chat_position'] ) ) : 'right',
 			'chat_display_mode'    => isset( $_POST['chat_display_mode'] ) ? sanitize_key( wp_unslash( $_POST['chat_display_mode'] ) ) : 'all',
 			'chat_page_ids'        => $raw_pages,
