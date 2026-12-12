@@ -29,7 +29,7 @@ final class Options {
 			'chat_subtitle'            => '',
 			'chat_welcome_message'     => '',
 			'chat_placeholder'         => '',
-			'chat_primary_color'       => '#E11D48',
+			'chat_primary_color'       => '#334155',
 			'chat_position'            => 'right',
 			'chat_display_mode'        => 'all',
 			'chat_page_ids'            => array(),
