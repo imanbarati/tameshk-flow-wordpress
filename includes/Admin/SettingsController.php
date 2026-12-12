@@ -73,6 +73,9 @@ final class SettingsController {
 		);
 
 		$provider = $payload['chat_provider'];
+		if ( $provider === 'local_openai' ) {
+			$payload['chat_widget_mode'] = 'native';
+		}
 		$valid_chat = $provider === 'local_openai' ? Options::is_valid_http_url( $payload['chat_base_url'] ) && $payload['chat_model'] !== '' : Options::is_valid_http_url( $chat_url );
 		if ( $chat_enabled === 1 && ! $valid_chat ) {
 			$payload['chat_enabled'] = 0;
