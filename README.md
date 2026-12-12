@@ -1,53 +1,62 @@
 # FlowBridge
 
-**A white-label WordPress and WooCommerce automation bridge with local AI chat.**
+**افزونهٔ متن‌باز و سفیدبرند برای اتوماسیون وردپرس و ووکامرس، همراه با اتصال مستقیم به هوش مصنوعی محلی.**
 
-FlowBridge connects WordPress and WooCommerce events to configurable webhooks and adds an embeddable AI chat widget. Local AI chat uses the OpenAI-compatible Chat Completions API, so no vendor account or cloud AI subscription is required.
+FlowBridge رویدادهای وردپرس و ووکامرس را به وب‌هوک‌های دلخواه متصل می‌کند و یک ابزارک گفت‌وگوی هوش مصنوعی به سایت می‌افزاید. برای گفت‌وگوی بومی می‌توانید از مدل‌های محلی و سرورهای سازگار با API استاندارد OpenAI استفاده کنید؛ بنابراین برای استفاده از مدل محلی نیازی به حساب ابری یا اشتراک ارائه‌دهندهٔ خاص ندارید.
 
-## Local AI providers
+## اتصال به هوش مصنوعی محلی
 
-Compatible with:
-- Ollama (OpenAI-compatible endpoint, commonly `http://127.0.0.1:11434/v1`)
-- LM Studio
-- LocalAI
-- llama.cpp server
-- vLLM
-- Jan
-- Any server implementing `POST /v1/chat/completions`
+سازگار با:
+- **Ollama** — نشانی پیش‌فرض رایج: `http://127.0.0.1:11434/v1`
+- **LM Studio**
+- **LocalAI**
+- **llama.cpp server**
+- **vLLM**
+- **Jan**
+- هر سروری که مسیر `POST /v1/chat/completions` را پیاده‌سازی کند.
 
-Configure **FlowBridge → Chat & Forms**:
-1. Enable the floating widget and choose **Native WordPress Light Widget**.
-2. Select **Local / OpenAI-compatible AI server**.
-3. Enter the base URL reachable from the WordPress server.
-4. Enter the exact model ID exposed by that server.
-5. Add an API key only if your server requires one. The key is encrypted before it is stored.
-6. Save and test the chat on the front end.
+### راه‌اندازی
 
-**Networking note:** `127.0.0.1` means the machine or container running WordPress. If WordPress and the model server run on different machines or containers, use a reachable LAN hostname/IP and ensure the server is bound to an interface WordPress can access. Do not expose an unauthenticated model server to the public internet.
+1. سرور مدل محلی را اجرا کنید.
+2. در پیشخوان وردپرس به **FlowBridge ← چت و فرم‌ها** بروید.
+3. ابزارک شناور را فعال و حالت **Native WordPress Light Widget** را انتخاب کنید.
+4. در بخش اتصال هوش مصنوعی، گزینهٔ **Local / OpenAI-compatible AI server** را انتخاب کنید.
+5. نشانی پایهٔ سرور و شناسهٔ دقیق مدل را وارد کنید.
+6. در صورت نیاز، کلید API را وارد کنید؛ این کلید در سمت سرور ذخیره می‌شود و به مرورگر بازدیدکنندگان ارسال نمی‌شود.
 
-## Other features
+**نکتهٔ شبکه:** نشانی `127.0.0.1` به ماشینی اشاره می‌کند که وردپرس روی آن اجرا می‌شود. اگر وردپرس داخل Docker یا کانتینر دیگری اجرا می‌شود، localhost به همان کانتینر اشاره دارد، نه میزبان. در این حالت از نام میزبان یا IP قابل دسترس در شبکه استفاده کنید. سرور مدل بدون احراز هویت را مستقیماً در اینترنت عمومی قرار ندهید.
 
-- WordPress events: published/updated posts, comments, user registration and login.
-- WooCommerce events: order creation/status changes, product saves and low stock.
-- Configurable webhook authentication, headers, methods, execution logs and retry.
-- External webhook chat compatibility for existing workflows.
-- Form and inline chat shortcodes.
-- WooCommerce HPOS compatibility and Persian/English translation support.
+## امکانات دیگر
 
-## Requirements
+- رویدادهای وردپرس: انتشار و ویرایش نوشته، دیدگاه، ثبت‌نام و ورود کاربر.
+- رویدادهای ووکامرس: ایجاد و تغییر وضعیت سفارش، ذخیرهٔ محصول و هشدار کمبود موجودی.
+- احراز هویت وب‌هوک، هدرهای سفارشی، گزارش اجرا و ارسال مجدد.
+- حفظ سازگاری با وب‌هوک‌های چت و فرم‌های خارجی.
+- کدهای کوتاه برای فرم و چت درون‌صفحه‌ای.
+- سازگاری با HPOS ووکامرس و رابط راست‌به‌چپ.
 
-- WordPress 6.2+
-- PHP 8.0+
-- WooCommerce is optional; only store triggers require it.
-- A local AI server is optional; any OpenAI-compatible endpoint can be used.
+## پیش‌نیازها
 
-## Installation
+- WordPress 6.2 یا بالاتر
+- PHP 8.0 یا بالاتر
+- نصب ووکامرس اختیاری است؛ فقط رویدادهای فروشگاهی به آن نیاز دارند.
+- اجرای مدل محلی اختیاری است؛ هر API سازگار با OpenAI نیز قابل استفاده است.
 
-Install the plugin ZIP from GitHub Releases or copy the plugin directory to `wp-content/plugins/`, then activate **FlowBridge** in WordPress.
+## نصب
 
-## Compatibility
+فایل ZIP را از بخش GitHub Releases دریافت و از پیشخوان وردپرس نصب کنید، یا پوشهٔ افزونه را در `wp-content/plugins/` قرار دهید و افزونهٔ **FlowBridge** را فعال کنید.
 
-This white-label fork retains legacy internal WordPress option names, text domain, REST route and shortcode identifiers so existing installations and embeds can be migrated without changing stored data. The visible product name and brand are FlowBridge.
+## سازگاری با نسخهٔ قبلی
+
+برای جلوگیری از شکستن نصب‌های قبلی، شناسه‌های داخلی قدیمی وردپرس، نام گزینه‌های دیتابیس، مسیر REST و کدهای کوتاه حفظ شده‌اند. نام و هویت قابل مشاهدهٔ محصول FlowBridge است.
+
+## English
+
+FlowBridge is a white-label WordPress and WooCommerce automation bridge with local AI chat. It supports Ollama, LM Studio, LocalAI, llama.cpp server, vLLM, Jan, and any OpenAI-compatible Chat Completions endpoint.
+
+Configure **FlowBridge → Chat & Forms**, enable the widget, select **Native WordPress Light Widget**, choose **Local / OpenAI-compatible AI server**, then enter the base URL and exact model ID. API keys are optional and are kept server-side.
+
+The AI URL must be reachable from the WordPress server. In container deployments, `127.0.0.1` refers to the WordPress container itself. Do not expose unauthenticated inference servers to the public internet.
 
 ## License
 
