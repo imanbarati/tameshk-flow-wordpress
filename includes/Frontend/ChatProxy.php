@@ -53,7 +53,7 @@ final class ChatProxy {
 		$headers = array( 'Content-Type' => 'application/json', 'Accept' => 'application/json', 'User-Agent' => 'FlowBridge-WordPress/' . TAMESHKFLOW_VERSION );
 		if ( $key !== '' ) { $headers['Authorization'] = 'Bearer ' . $key; }
 		$response = wp_remote_post( $url, array(
-			'timeout' => max( 10, min( 120, absint( Options::get( 'request_timeout', 60 ) ) ) ),
+			'timeout' => max( 60, min( 180, absint( Options::get( 'request_timeout', 60 ) ) ) ),
 			'redirection' => 0,
 			'headers' => $headers,
 			'body' => wp_json_encode( array( 'model' => $model, 'messages' => $this->sanitize_history( $history, $message ), 'stream' => false ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ),
