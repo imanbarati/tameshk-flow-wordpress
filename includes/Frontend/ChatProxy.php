@@ -14,7 +14,7 @@ final class ChatProxy {
 	public function register(): void { add_action( 'rest_api_init', array( $this, 'register_routes' ) ); }
 
 	public function register_routes(): void {
-		register_rest_route( 'tameshk-flow/v1', '/chat', array(
+		$route_args = array(
 			'methods' => \WP_REST_Server::CREATABLE,
 			'callback' => array( $this, 'handle_message' ),
 			'permission_callback' => '__return_true',
@@ -24,6 +24,8 @@ final class ChatProxy {
 				'messages' => array( 'required' => false, 'type' => 'array' ),
 			),
 		) );
+		register_rest_route( 'flowbridge/v1', '/chat', $route_args );
+		register_rest_route( 'tameshk-flow/v1', '/chat', $route_args );
 	}
 
 	public function handle_message( \WP_REST_Request $request ): \WP_REST_Response|\WP_Error {
