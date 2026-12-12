@@ -23,7 +23,7 @@ final class ChatProxy {
 				'sessionId' => array( 'required' => false, 'type' => 'string', 'sanitize_callback' => 'sanitize_text_field' ),
 				'messages' => array( 'required' => false, 'type' => 'array' ),
 			),
-		) );
+		);
 		register_rest_route( 'flowbridge/v1', '/chat', $route_args );
 		register_rest_route( 'tameshk-flow/v1', '/chat', $route_args );
 	}
