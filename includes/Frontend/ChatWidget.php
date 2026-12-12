@@ -21,9 +21,9 @@ final class ChatWidget {
 		}
 
 		$settings = Options::all();
-		$color    = sanitize_hex_color( (string) ( $settings['chat_primary_color'] ?? '#E11D48' ) );
+		$color    = sanitize_hex_color( (string) ( $settings['chat_primary_color'] ?? '#334155' ) );
 		if ( ! $color ) {
-			$color = '#E11D48';
+			$color = '#334155';
 		}
 
 		wp_enqueue_style(
