@@ -15,10 +15,10 @@ $tameshkflow_notice       = is_array( $tameshkflow_view['notice'] ?? null ) ? $t
     <div class="tf-shell">
         <header class="tf-topbar">
             <a class="tf-brand" href="<?php echo esc_url( admin_url( 'admin.php?page=tameshk-flow' ) ); ?>">
-                <img src="<?php echo esc_url( TAMESHKFLOW_URL . 'assets/images/logo/svg/logo-lockup.svg' ); ?>" alt="<?php echo esc_attr__( 'Tameshk Flow', 'tameshk-flow' ); ?>" class="tf-brand-logo">
+                <img src="<?php echo esc_url( TAMESHKFLOW_URL . 'assets/images/logo/svg/logo-lockup.svg' ); ?>" alt="<?php echo esc_attr__( 'FlowBridge', 'tameshk-flow' ); ?>" class="tf-brand-logo">
             </a>
 
-            <nav class="tf-nav" aria-label="<?php echo esc_attr__( 'Tameshk Flow Navigation', 'tameshk-flow' ); ?>">
+            <nav class="tf-nav" aria-label="<?php echo esc_attr__( 'FlowBridge Navigation', 'tameshk-flow' ); ?>">
 				<?php foreach ( $tameshkflow_nav as $tameshkflow_item ) : ?>
 					<?php $tameshkflow_is_active = ( $tameshkflow_current_page === $tameshkflow_item['slug'] ); ?>
                     <a href="<?php echo esc_url( admin_url( 'admin.php?page=' . $tameshkflow_item['slug'] ) ); ?>" class="tf-nav-link <?php echo $tameshkflow_is_active ? 'is-active' : ''; ?>">
