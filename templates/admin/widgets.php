@@ -75,7 +75,7 @@ $tameshkflow_chat_enabled   = ! empty( $tameshkflow_settings['chat_enabled'] );
 				<?php echo esc_html__( 'Chat Webhook URL', 'tameshk-flow' ); ?>
                 <span class="tf-req-mark <?php echo $tameshkflow_chat_enabled ? '' : 'tf-hidden'; ?>" data-tf-req-indicator="tf_chat_webhook_url">*</span>
             </label>
-            <input type="url" id="tf_chat_webhook_url" name="chat_webhook_url" class="tf-input tf-ltr" value="<?php echo esc_attr( (string) ( $tameshkflow_settings['chat_webhook_url'] ?? '' ) ); ?>" placeholder="https://tameshkflow.ir/webhook/YOUR-TOKEN/chat" <?php echo $tameshkflow_chat_enabled ? 'required' : ''; ?>>
+            <input type="url" id="tf_chat_webhook_url" name="chat_webhook_url" class="tf-input tf-ltr" value="<?php echo esc_attr( (string) ( $tameshkflow_settings['chat_webhook_url'] ?? '' ) ); ?>" placeholder="https://your-server.example/webhook/YOUR-TOKEN/chat" >
             <p class="tf-help"><?php echo esc_html__( 'Compatibility mode for external workflow platforms that expose a chat webhook.', 'tameshk-flow' ); ?></p>
         </div>
 
