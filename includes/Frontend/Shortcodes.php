@@ -11,7 +11,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 final class Shortcodes {
 
 	public function register(): void {
+		add_shortcode( 'flowbridge_form', array( $this, 'render_form' ) );
 		add_shortcode( 'tameshkflow_form', array( $this, 'render_form' ) );
+		add_shortcode( 'flowbridge_chat', array( $this, 'render_chat' ) );
 		add_shortcode( 'tameshkflow_chat', array( $this, 'render_chat' ) );
 	}
 
@@ -20,7 +22,7 @@ final class Shortcodes {
 			array(
 				'url'    => '',
 				'height' => 620,
-				'title'  => __( 'Tameshk Flow Form', 'tameshk-flow' ),
+				'title'  => __( 'FlowBridge Form', 'tameshk-flow' ),
 			),
 			is_array( $atts ) ? $atts : array(),
 			'tameshkflow_form'
@@ -40,7 +42,7 @@ final class Shortcodes {
 				'url'    => '',
 				'height' => 540,
 				'theme'  => 'light',
-				'title'  => __( 'Tameshk Flow Chat', 'tameshk-flow' ),
+				'title'  => __( 'FlowBridge Chat', 'tameshk-flow' ),
 			),
 			is_array( $atts ) ? $atts : array(),
 			'tameshkflow_chat'
@@ -69,7 +71,7 @@ final class Shortcodes {
 
 		if ( ! Options::is_valid_http_url( $url ) ) {
 			if ( current_user_can( 'manage_options' ) ) {
-				return '<div class="tf-embed-notice">' . esc_html__( 'Tameshk Flow: Please provide a valid public URL in the shortcode.', 'tameshk-flow' ) . '</div>';
+				return '<div class="tf-embed-notice">' . esc_html__( 'FlowBridge: Please provide a valid public URL in the shortcode.', 'tameshk-flow' ) . '</div>';
 			}
 
 			return '';
