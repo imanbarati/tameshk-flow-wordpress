@@ -34,15 +34,15 @@ jobs:
       - name: Build plugin ZIP
         run: |
           STAGE_DIR="$(mktemp -d)"
-          mkdir -p "${STAGE_DIR}/flowbridge"
-          cp -a . "${STAGE_DIR}/flowbridge/"
+          mkdir -p "${STAGE_DIR}/tameshk-flow"
+          cp -a . "${STAGE_DIR}/tameshk-flow/"
           rm -rf \
-            "${STAGE_DIR}/flowbridge/.git" \
-            "${STAGE_DIR}/flowbridge/.github" \
-            "${STAGE_DIR}/flowbridge/.gitignore" \
-            "${STAGE_DIR}/flowbridge/.idea" \
-            "${STAGE_DIR}/flowbridge/README.md"
-          (cd "${STAGE_DIR}" && zip -r "${GITHUB_WORKSPACE}/flowbridge.zip" flowbridge)
+            "${STAGE_DIR}/tameshk-flow/.git" \
+            "${STAGE_DIR}/tameshk-flow/.github" \
+            "${STAGE_DIR}/tameshk-flow/.gitignore" \
+            "${STAGE_DIR}/tameshk-flow/.idea" \
+            "${STAGE_DIR}/tameshk-flow/README.md"
+          (cd "${STAGE_DIR}" && zip -r "${GITHUB_WORKSPACE}/tameshk-flow.zip" flowbridge)
           rm -rf "${STAGE_DIR}"
 
       - name: Publish GitHub Release
