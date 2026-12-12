@@ -131,6 +131,17 @@
             syncMode();
         });
 
+        document.querySelectorAll('[data-tf-provider-select]').forEach(function (providerSelect) {
+            var syncProvider = function () {
+                var provider = providerSelect.value;
+                document.querySelectorAll('[data-tf-provider-panel]').forEach(function (panel) {
+                    panel.classList.toggle('tf-hidden', panel.getAttribute('data-tf-provider-panel') !== provider);
+                });
+            };
+            providerSelect.addEventListener('change', syncProvider);
+            syncProvider();
+        });
+
         var allDropdowns = [];
 
         function closeAllDropdowns(except) {

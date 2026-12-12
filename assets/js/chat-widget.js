@@ -219,7 +219,8 @@
                 },
                 body: JSON.stringify({
                     chatInput: text,
-                    sessionId: state.sessionId
+                    sessionId: state.sessionId,
+                    messages: state.messages.slice(-20).map(function (item) { return { role: item.role === 'bot' ? 'assistant' : item.role, content: item.text }; })
                 })
             })
                 .then(function (res) {

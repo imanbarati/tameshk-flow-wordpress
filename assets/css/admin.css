@@ -1,8 +1,8 @@
 .tf-wrap {
-    --tf-brand: #E11D48;
-    --tf-brand-hover: #BE123C;
-    --tf-brand-soft: #FFF1F2;
-    --tf-brand-border: #FECDD3;
+    --tf-brand: #334155;
+    --tf-brand-hover: #1E293B;
+    --tf-brand-soft: #F1F5F9;
+    --tf-brand-border: #CBD5E1;
     --tf-bg: #F8FAFC;
     --tf-surface: #FFFFFF;
     --tf-text: #0F172A;
@@ -14,8 +14,8 @@
     margin-inline-start: -20px;
     padding: 24px 28px 48px;
     background:
-            radial-gradient(circle at 88% 0%, rgba(225, 29, 72, 0.09), transparent 40%),
-            radial-gradient(circle at 12% 10%, rgba(244, 63, 94, 0.05), transparent 36%),
+            radial-gradient(circle at 88% 0%, rgba(51, 65, 85, 0.08), transparent 40%),
+            radial-gradient(circle at 12% 10%, rgba(100, 116, 139, 0.04), transparent 36%),
             var(--tf-bg);
     color: var(--tf-text);
     box-sizing: border-box;
@@ -165,8 +165,8 @@
 }
 
 .tf-alert-error {
-    background: #FFF1F2;
-    border-color: #FECDD3;
+    background: #F1F5F9;
+    border-color: #CBD5E1;
     color: #9F1239;
 }
 
@@ -255,8 +255,8 @@
 }
 
 .tf-icon-rose {
-    background: #FFF1F2;
-    color: #E11D48;
+    background: #F1F5F9;
+    color: #334155;
 }
 
 .tf-icon-sky {
@@ -486,8 +486,8 @@
 }
 
 .tf-danger-box {
-    background: #FFF1F2;
-    border-color: #FECDD3;
+    background: #F1F5F9;
+    border-color: #CBD5E1;
 }
 
 .tf-switch {
@@ -767,8 +767,8 @@
 }
 
 .tf-pill-error {
-    background: #FFF1F2;
-    color: #BE123C;
+    background: #F1F5F9;
+    color: #1E293B;
 }
 
 .tf-pill-rose {
@@ -794,12 +794,12 @@
 
 .tf-btn-danger-ghost {
     background: #FFFFFF;
-    color: #BE123C;
-    border-color: #FECDD3;
+    color: #1E293B;
+    border-color: #CBD5E1;
 }
 
 .tf-btn-danger-ghost:hover {
-    background: #FFF1F2;
+    background: #F1F5F9;
     border-color: #FDA4AF;
     color: #9F1239;
 }

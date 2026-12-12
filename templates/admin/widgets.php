@@ -17,7 +17,7 @@ $tameshkflow_chat_enabled   = ! empty( $tameshkflow_settings['chat_enabled'] );
 <div class="tf-page-header">
     <div>
         <h1 class="tf-page-title"><?php echo esc_html__( 'AI Chat Widget & Shortcodes', 'tameshk-flow' ); ?></h1>
-        <p class="tf-page-subtitle"><?php echo esc_html__( 'Connect your Tameshk Flow Chat and Form triggers directly to your WordPress site.', 'tameshk-flow' ); ?></p>
+        <p class="tf-page-subtitle"><?php echo esc_html__( 'Connect local AI runtimes or any OpenAI-compatible endpoint, with optional external webhook workflows.', 'tameshk-flow' ); ?></p>
     </div>
 </div>
 
@@ -33,31 +33,59 @@ $tameshkflow_chat_enabled   = ! empty( $tameshkflow_settings['chat_enabled'] );
 
         <div class="tf-field tf-field-toggle">
             <label class="tf-switch">
-                <input type="checkbox" id="tf_chat_enabled" name="chat_enabled" value="1" <?php checked( $tameshkflow_chat_enabled ); ?> data-tf-require-target="tf_chat_webhook_url">
+                <input type="checkbox" id="tf_chat_enabled" name="chat_enabled" value="1" <?php checked( $tameshkflow_chat_enabled ); ?> data-tf-require-target="tf_chat_base_url">
                 <span class="tf-switch-slider"></span>
             </label>
             <div>
                 <strong><?php echo esc_html__( 'Enable floating chat widget', 'tameshk-flow' ); ?></strong>
-                <p class="tf-help"><?php echo esc_html__( 'Display the Tameshk Flow AI assistant bubble in the corner of your site.', 'tameshk-flow' ); ?></p>
+                <p class="tf-help"><?php echo esc_html__( 'Display your chosen AI assistant in the corner of your site. Requests are routed through your WordPress server.', 'tameshk-flow' ); ?></p>
             </div>
         </div>
 
         <div class="tf-field">
+            <label for="tf_chat_provider" class="tf-label"><?php echo esc_html__( 'AI Connection', 'tameshk-flow' ); ?></label>
+            <select id="tf_chat_provider" name="chat_provider" class="tf-select" data-tf-provider-select>
+                <option value="local_openai" <?php selected( (string) ( $tameshkflow_settings['chat_provider'] ?? 'local_openai' ), 'local_openai' ); ?>><?php echo esc_html__( 'Local / OpenAI-compatible AI server', 'tameshk-flow' ); ?></option>
+                <option value="webhook" <?php selected( (string) ( $tameshkflow_settings['chat_provider'] ?? 'webhook' ), 'webhook' ); ?>><?php echo esc_html__( 'External webhook (legacy)', 'tameshk-flow' ); ?></option>
+            </select>
+            <p class="tf-help"><?php echo esc_html__( 'Supports Ollama, LM Studio, LocalAI, llama.cpp server, vLLM, Jan and compatible APIs.', 'tameshk-flow' ); ?></p>
+        </div>
+
+        <div data-tf-provider-panel="local_openai">
+            <div class="tf-field">
+                <label for="tf_chat_base_url" class="tf-label"><?php echo esc_html__( 'AI Server Base URL', 'tameshk-flow' ); ?></label>
+                <input type="url" id="tf_chat_base_url" name="chat_base_url" class="tf-input tf-ltr" value="<?php echo esc_attr( (string) ( $tameshkflow_settings['chat_base_url'] ?? 'http://127.0.0.1:11434/v1' ) ); ?>" placeholder="http://127.0.0.1:11434/v1">
+                <p class="tf-help"><?php echo esc_html__( 'Ollama default: http://127.0.0.1:11434/v1. Use the address reachable from the WordPress server.', 'tameshk-flow' ); ?></p>
+            </div>
+            <div class="tf-field-row">
+                <div class="tf-field">
+                    <label for="tf_chat_model" class="tf-label"><?php echo esc_html__( 'Model ID', 'tameshk-flow' ); ?></label>
+                    <input type="text" id="tf_chat_model" name="chat_model" class="tf-input tf-ltr" value="<?php echo esc_attr( (string) ( $tameshkflow_settings['chat_model'] ?? 'llama3.2' ) ); ?>" placeholder="llama3.2">
+                </div>
+                <div class="tf-field">
+                    <label for="tf_chat_api_key" class="tf-label"><?php echo esc_html__( 'API Key (optional)', 'tameshk-flow' ); ?></label>
+                    <input type="password" id="tf_chat_api_key" name="chat_api_key" class="tf-input tf-ltr" value="" autocomplete="new-password" placeholder="Leave blank to keep saved key">
+                    <p class="tf-help"><?php echo esc_html__( 'Encrypted at rest. Leave blank to keep the current key.', 'tameshk-flow' ); ?></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tf-field" data-tf-provider-panel="webhook">
             <label for="tf_chat_webhook_url" class="tf-label">
-				<?php echo esc_html__( 'Tameshk Flow Chat URL', 'tameshk-flow' ); ?>
+				<?php echo esc_html__( 'Chat Webhook URL', 'tameshk-flow' ); ?>
                 <span class="tf-req-mark <?php echo $tameshkflow_chat_enabled ? '' : 'tf-hidden'; ?>" data-tf-req-indicator="tf_chat_webhook_url">*</span>
             </label>
             <input type="url" id="tf_chat_webhook_url" name="chat_webhook_url" class="tf-input tf-ltr" value="<?php echo esc_attr( (string) ( $tameshkflow_settings['chat_webhook_url'] ?? '' ) ); ?>" placeholder="https://tameshkflow.ir/webhook/YOUR-TOKEN/chat" <?php echo $tameshkflow_chat_enabled ? 'required' : ''; ?>>
-            <p class="tf-help"><?php echo esc_html__( 'Copy the Public Chat URL from your "On Chat Message" trigger node in Tameshk Flow.', 'tameshk-flow' ); ?></p>
+            <p class="tf-help"><?php echo esc_html__( 'Compatibility mode for external workflow platforms that expose a chat webhook.', 'tameshk-flow' ); ?></p>
         </div>
 
         <div class="tf-field">
             <label for="tf_chat_widget_mode" class="tf-label"><?php echo esc_html__( 'Widget Display Mode', 'tameshk-flow' ); ?></label>
             <select id="tf_chat_widget_mode" name="chat_widget_mode" class="tf-select" data-tf-mode-select>
-                <option value="embed" <?php selected( $tameshkflow_widget_mode, 'embed' ); ?>><?php echo esc_html__( 'Tameshk Flow Embedded Chat (Built-in Responsive UI)', 'tameshk-flow' ); ?></option>
+                <option value="embed" <?php selected( $tameshkflow_widget_mode, 'embed' ); ?>><?php echo esc_html__( 'External embedded chat (iframe)', 'tameshk-flow' ); ?></option>
                 <option value="native" <?php selected( $tameshkflow_widget_mode, 'native' ); ?>><?php echo esc_html__( 'Native WordPress Light Widget (Proxy API)', 'tameshk-flow' ); ?></option>
             </select>
-            <p class="tf-help"><?php echo esc_html__( 'Embedded mode loads your Tameshk Flow chat page directly inside the floating corner popup.', 'tameshk-flow' ); ?></p>
+            <p class="tf-help"><?php echo esc_html__( 'Embedded mode loads the configured public chat page. Local AI connections use the native widget.', 'tameshk-flow' ); ?></p>
         </div>
 
         <div class="tf-field <?php echo $tameshkflow_widget_mode !== 'embed' ? 'tf-hidden' : ''; ?>" data-tf-mode-panel="embed">
@@ -146,10 +174,10 @@ $tameshkflow_chat_enabled   = ! empty( $tameshkflow_settings['chat_enabled'] );
                 <h2><?php echo esc_html__( 'Form Embed Shortcode', 'tameshk-flow' ); ?></h2>
             </div>
             <p class="tf-card-text">
-				<?php echo esc_html__( 'Embed any Tameshk Flow "On Form Submission" trigger inside pages or posts using this shortcode:', 'tameshk-flow' ); ?>
+				<?php echo esc_html__( 'Embed any external form endpoint inside pages or posts using this shortcode:', 'tameshk-flow' ); ?>
             </p>
             <div class="tf-code-box">
-                <code class="tf-ltr" id="tf-sc-form">[tameshkflow_form url="https://tameshkflow.ir/webhook/TOKEN/form" height="620"]</code>
+                <code class="tf-ltr" id="tf-sc-form">[tameshkflow_form url="https://your-server.example/webhook/TOKEN/form" height="620"]</code>
                 <button type="button" class="tf-btn tf-btn-secondary tf-btn-xs" data-tf-copy="#tf-sc-form">
 					<?php Icon::render( 'copy', 15 ); ?>
                     <span><?php echo esc_html__( 'Copy', 'tameshk-flow' ); ?></span>
@@ -166,7 +194,7 @@ $tameshkflow_chat_enabled   = ! empty( $tameshkflow_settings['chat_enabled'] );
 				<?php echo esc_html__( 'Place an inline AI chat box directly inside any page content:', 'tameshk-flow' ); ?>
             </p>
             <div class="tf-code-box">
-                <code class="tf-ltr" id="tf-sc-chat">[tameshkflow_chat url="https://tameshkflow.ir/webhook/TOKEN/chat" height="540"]</code>
+                <code class="tf-ltr" id="tf-sc-chat">[tameshkflow_chat url="https://your-server.example/webhook/TOKEN/chat" height="540"]</code>
                 <button type="button" class="tf-btn tf-btn-secondary tf-btn-xs" data-tf-copy="#tf-sc-chat">
 					<?php Icon::render( 'copy', 15 ); ?>
                     <span><?php echo esc_html__( 'Copy', 'tameshk-flow' ); ?></span>

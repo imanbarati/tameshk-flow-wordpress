@@ -61,7 +61,7 @@ final class ChatWidget {
 				'endpoint'       => esc_url_raw( rest_url( 'tameshk-flow/v1/chat' ) ),
 				'welcomeMessage' => $welcome,
 				'errorMessage'   => __( 'Unable to reach the assistant right now. Please try again.', 'tameshk-flow' ),
-				'storageKey'     => 'tameshkflow_chat_' . md5( home_url() ),
+				'storageKey'     => 'flowbridge_chat_' . md5( home_url() ),
 			)
 		);
 	}
@@ -104,10 +104,9 @@ final class ChatWidget {
 			return false;
 		}
 
-		$url = trim( (string) ( $settings['chat_webhook_url'] ?? '' ) );
-		if ( ! Options::is_valid_http_url( $url ) ) {
-			return false;
-		}
+		$provider = (string) ( $settings['chat_provider'] ?? 'webhook' );
+		$url = $provider === 'local_openai' ? (string) ( $settings['chat_base_url'] ?? '' ) : (string) ( $settings['chat_webhook_url'] ?? '' );
+		if ( ! Options::is_valid_http_url( $url ) || ( $provider === 'local_openai' && trim( (string) ( $settings['chat_model'] ?? '' ) ) === '' ) ) { return false; }
 
 		$mode        = (string) ( $settings['chat_display_mode'] ?? 'all' );
 		$page_ids    = is_array( $settings['chat_page_ids'] ?? null ) ? array_map( 'absint', $settings['chat_page_ids'] ) : array();

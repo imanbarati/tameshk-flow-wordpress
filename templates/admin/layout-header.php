@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 $tameshkflow_current_page = (string) ( $tameshkflow_view['current_page'] ?? '' );
 $tameshkflow_nav          = is_array( $tameshkflow_view['nav'] ?? null ) ? $tameshkflow_view['nav'] : array();
-$tameshkflow_app_url      = (string) ( $tameshkflow_view['app_url'] ?? 'https://tameshkflow.ir' );
+$tameshkflow_app_url      = (string) ( $tameshkflow_view['app_url'] ?? '' );
 $tameshkflow_notice       = is_array( $tameshkflow_view['notice'] ?? null ) ? $tameshkflow_view['notice'] : null;
 ?>
 <div class="tf-wrap">

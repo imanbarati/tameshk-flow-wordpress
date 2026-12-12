@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 $tameshkflow_settings    = is_array( $tameshkflow_view['settings'] ?? null ) ? $tameshkflow_view['settings'] : array();
 $tameshkflow_stats       = is_array( $tameshkflow_view['stats'] ?? null ) ? $tameshkflow_view['stats'] : array();
 $tameshkflow_has_wc      = ! empty( $tameshkflow_view['has_wc'] );
-$tameshkflow_chat_active = ! empty( $tameshkflow_settings['chat_enabled'] ) && ! empty( $tameshkflow_settings['chat_webhook_url'] );
+$tameshkflow_chat_active = ! empty( $tameshkflow_settings['chat_enabled'] );
 ?>
 <section class="tf-hero">
 	<div class="tf-hero-content">

@@ -21,6 +21,10 @@ final class Options {
 			'chat_widget_mode'         => 'embed',
 			'chat_theme'               => 'auto',
 			'chat_webhook_url'         => '',
+			'chat_provider'            => 'local_openai',
+			'chat_base_url'            => 'http://127.0.0.1:11434/v1',
+			'chat_model'               => 'llama3.2',
+			'chat_api_key'             => '',
 			'chat_title'               => '',
 			'chat_subtitle'            => '',
 			'chat_welcome_message'     => '',
@@ -98,9 +102,16 @@ final class Options {
 
 		$chat_url                  = isset( $data['chat_webhook_url'] ) ? esc_url_raw( trim( (string) $data['chat_webhook_url'] ) ) : '';
 		$clean['chat_webhook_url'] = $chat_url;
-
-		if ( $clean['chat_enabled'] === 1 && ! self::is_valid_http_url( $chat_url ) ) {
-			$clean['chat_enabled'] = 0;
+		$provider = isset( $data['chat_provider'] ) ? sanitize_key( (string) $data['chat_provider'] ) : $defaults['chat_provider'];
+		$clean['chat_provider'] = in_array( $provider, array( 'local_openai', 'webhook' ), true ) ? $provider : 'local_openai';
+		$base_url = isset( $data['chat_base_url'] ) ? esc_url_raw( trim( (string) $data['chat_base_url'] ) ) : $defaults['chat_base_url'];
+		$clean['chat_base_url'] = $base_url !== '' ? untrailingslashit( $base_url ) : $defaults['chat_base_url'];
+		$clean['chat_model'] = isset( $data['chat_model'] ) ? sanitize_text_field( (string) $data['chat_model'] ) : $defaults['chat_model'];
+		$api_key = trim( (string) ( $data['chat_api_key'] ?? '' ) );
+		$clean['chat_api_key'] = $api_key === '' ? '' : ( str_starts_with( $api_key, 'enc:v1:' ) ? $api_key : Crypto::encrypt( sanitize_text_field( $api_key ) ) );
+		if ( $clean['chat_enabled'] === 1 ) {
+			$valid = $clean['chat_provider'] === 'local_openai' ? self::is_valid_http_url( $clean['chat_base_url'] ) && $clean['chat_model'] !== '' : self::is_valid_http_url( $chat_url );
+			if ( ! $valid ) { $clean['chat_enabled'] = 0; }
 		}
 
 		$clean['chat_title']           = isset( $data['chat_title'] ) ? sanitize_text_field( (string) $data['chat_title'] ) : '';

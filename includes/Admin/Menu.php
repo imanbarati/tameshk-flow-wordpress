@@ -23,8 +23,8 @@ final class Menu {
 		$icon_url = TAMESHKFLOW_URL . 'assets/images/logo/svg/logo-mark.svg';
 
 		add_menu_page(
-			__( 'Tameshk Flow', 'tameshk-flow' ),
-			__( 'Tameshk Flow', 'tameshk-flow' ),
+			__( 'FlowBridge', 'tameshk-flow' ),
+			__( 'FlowBridge', 'tameshk-flow' ),
 			'manage_options',
 			'tameshk-flow',
 			array( $this->renderer, 'render_dashboard' ),
