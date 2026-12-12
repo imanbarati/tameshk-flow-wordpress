@@ -177,7 +177,7 @@ $tameshkflow_chat_enabled   = ! empty( $tameshkflow_settings['chat_enabled'] );
 				<?php echo esc_html__( 'Embed any external form endpoint inside pages or posts using this shortcode:', 'tameshk-flow' ); ?>
             </p>
             <div class="tf-code-box">
-                <code class="tf-ltr" id="tf-sc-form">[tameshkflow_form url="https://your-server.example/webhook/TOKEN/form" height="620"]</code>
+                <code class="tf-ltr" id="tf-sc-form">[flowbridge_form url="https://your-server.example/webhook/TOKEN/form" height="620"]</code>
                 <button type="button" class="tf-btn tf-btn-secondary tf-btn-xs" data-tf-copy="#tf-sc-form">
 					<?php Icon::render( 'copy', 15 ); ?>
                     <span><?php echo esc_html__( 'Copy', 'tameshk-flow' ); ?></span>
@@ -194,7 +194,7 @@ $tameshkflow_chat_enabled   = ! empty( $tameshkflow_settings['chat_enabled'] );
 				<?php echo esc_html__( 'Place an inline AI chat box directly inside any page content:', 'tameshk-flow' ); ?>
             </p>
             <div class="tf-code-box">
-                <code class="tf-ltr" id="tf-sc-chat">[tameshkflow_chat url="https://your-server.example/webhook/TOKEN/chat" height="540"]</code>
+                <code class="tf-ltr" id="tf-sc-chat">[flowbridge_chat url="https://your-server.example/webhook/TOKEN/chat" height="540"]</code>
                 <button type="button" class="tf-btn tf-btn-secondary tf-btn-xs" data-tf-copy="#tf-sc-chat">
 					<?php Icon::render( 'copy', 15 ); ?>
                     <span><?php echo esc_html__( 'Copy', 'tameshk-flow' ); ?></span>
