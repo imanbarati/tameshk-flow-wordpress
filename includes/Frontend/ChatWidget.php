@@ -55,7 +55,7 @@ final class ChatWidget {
 			'tameshkflow-chat-widget',
 			'tameshkflowChat',
 			array(
-				'mode'           => (string) ( $settings['chat_widget_mode'] ?? 'embed' ),
+				'mode'           => (string) ( $settings['chat_widget_mode'] ?? 'native' ),
 				'theme'          => (string) ( $settings['chat_theme'] ?? 'auto' ),
 				'embedUrl'       => esc_url_raw( (string) ( $settings['chat_webhook_url'] ?? '' ) ),
 				'endpoint'       => esc_url_raw( rest_url( 'tameshk-flow/v1/chat' ) ),
